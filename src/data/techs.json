@@ -1,0 +1,239 @@
+{
+  "branchMeta": {
+    "energy": {
+      "label": "行星能源儲備",
+      "icon": "⚡",
+      "color": "#facc15",
+      "bg": "rgba(250, 204, 21, 0.12)"
+    },
+    "ecology": {
+      "label": "生態氣候穩定",
+      "icon": "🌿",
+      "color": "#4ade80",
+      "bg": "rgba(74, 222, 128, 0.12)"
+    },
+    "cohesion": {
+      "label": "文明社會凝聚",
+      "icon": "🤝",
+      "color": "#c084fc",
+      "bg": "rgba(192, 132, 252, 0.12)"
+    }
+  },
+  "tierLabels": {
+    "1": "時代 I · 基礎架構",
+    "2": "時代 II · 系統整合",
+    "3": "時代 III · 雙軌分支",
+    "4": "時代 IV · 終極設施"
+  },
+  "nodes": [
+    {
+      "id": "tech_energy_base",
+      "branch": "energy",
+      "tier": 1,
+      "slot": "center",
+      "icon": "grid_base",
+      "name": "基礎電網調度",
+      "description": "每回合能源 +1，能源負面損耗減免 10%",
+      "cost": 1,
+      "passiveEffects": { "energy": 1 },
+      "lossDampening": { "energy": 0.1 }
+    },
+    {
+      "id": "tech_energy_grid",
+      "branch": "energy",
+      "tier": 2,
+      "slot": "center",
+      "icon": "superconductor",
+      "name": "智慧超導微網",
+      "description": "每回合能源 +2，能源負面損耗再減免 15%",
+      "cost": 2,
+      "requires": "tech_energy_base",
+      "passiveEffects": { "energy": 2 },
+      "lossDampening": { "energy": 0.15 }
+    },
+    {
+      "id": "tech_energy_solar",
+      "branch": "energy",
+      "tier": 3,
+      "slot": "left",
+      "icon": "solar_array",
+      "name": "軌道太陽能集電陣",
+      "description": "每回合能源 +3，天文災害事件檢定成功率 +12%",
+      "cost": 2,
+      "requires": "tech_energy_grid",
+      "passiveEffects": { "energy": 3 },
+      "gambleModifier": {
+        "stages": ["astronomical"],
+        "delta": 0.12,
+        "note": "軌道供電冗餘 +12%"
+      }
+    },
+    {
+      "id": "tech_energy_zeropoint_theory",
+      "branch": "energy",
+      "tier": 3,
+      "slot": "right",
+      "icon": "zeropoint_theory",
+      "name": "高能零點技術",
+      "description": "每回合訊號 +1，解鎖「高能零點反應爐」前置理論",
+      "cost": 2,
+      "requires": "tech_energy_grid",
+      "passiveEffects": { "signal": 1 }
+    },
+    {
+      "id": "tech_energy_zeropoint_reactor",
+      "branch": "energy",
+      "tier": 4,
+      "slot": "right",
+      "icon": "zeropoint_reactor",
+      "name": "高能零點反應爐",
+      "description": "每回合能源 +5、訊號 +2，但過載風險使科技事件失敗率 +6%",
+      "cost": 3,
+      "requires": "tech_energy_zeropoint_theory",
+      "passiveEffects": { "energy": 5, "signal": 2 },
+      "gambleModifier": {
+        "stages": ["technological"],
+        "delta": -0.06,
+        "note": "零點過載風險 -6%"
+      }
+    },
+    {
+      "id": "tech_eco_base",
+      "branch": "ecology",
+      "tier": 1,
+      "slot": "center",
+      "icon": "eco_monitor",
+      "name": "大氣碳循環監測",
+      "description": "每回合生態 +1，生態負面損耗減免 10%",
+      "cost": 1,
+      "passiveEffects": { "ecology": 1 },
+      "lossDampening": { "ecology": 0.1 }
+    },
+    {
+      "id": "tech_eco_carbon",
+      "branch": "ecology",
+      "tier": 2,
+      "slot": "center",
+      "icon": "carbon_capture",
+      "name": "閉環碳捕捉與人工降雨",
+      "description": "每回合生態 +2，生態負面損耗再減免 15%",
+      "cost": 2,
+      "requires": "tech_eco_base",
+      "passiveEffects": { "ecology": 2 },
+      "lossDampening": { "ecology": 0.15 }
+    },
+    {
+      "id": "tech_eco_seeds",
+      "branch": "ecology",
+      "tier": 3,
+      "slot": "left",
+      "icon": "gene_seeds",
+      "name": "抗逆境基因種子庫",
+      "description": "每回合生態 +3，生物與生態事件檢定成功率 +15%",
+      "cost": 2,
+      "requires": "tech_eco_carbon",
+      "passiveEffects": { "ecology": 3 },
+      "gambleModifier": {
+        "stages": ["biological"],
+        "delta": 0.15,
+        "note": "基因備份支援 +15%"
+      }
+    },
+    {
+      "id": "tech_eco_gaia_theory",
+      "branch": "ecology",
+      "tier": 3,
+      "slot": "right",
+      "icon": "gaia_theory",
+      "name": "行星生物圈微調理論",
+      "description": "每回合生態 +2，解鎖「蓋亞氣候調控矩陣」前置理論",
+      "cost": 2,
+      "requires": "tech_eco_carbon",
+      "passiveEffects": { "ecology": 2 }
+    },
+    {
+      "id": "tech_eco_gaia_matrix",
+      "branch": "ecology",
+      "tier": 4,
+      "slot": "right",
+      "icon": "gaia_matrix",
+      "name": "蓋亞行星氣候調控矩陣",
+      "description": "每回合生態 +4、凝聚 +1，生態負面損耗額外減免 25%",
+      "cost": 3,
+      "requires": "tech_eco_gaia_theory",
+      "passiveEffects": { "ecology": 4, "cohesion": 1 },
+      "lossDampening": { "ecology": 0.25 }
+    },
+    {
+      "id": "tech_coh_base",
+      "branch": "cohesion",
+      "tier": 1,
+      "slot": "center",
+      "icon": "info_law",
+      "name": "全球資訊透明法案",
+      "description": "每回合凝聚 +1，凝聚負面損耗減免 10%",
+      "cost": 1,
+      "passiveEffects": { "cohesion": 1 },
+      "lossDampening": { "cohesion": 0.1 }
+    },
+    {
+      "id": "tech_coh_consensus",
+      "branch": "cohesion",
+      "tier": 2,
+      "slot": "center",
+      "icon": "consensus",
+      "name": "去中心化共識協議",
+      "description": "每回合凝聚 +2，凝聚負面損耗再減免 15%",
+      "cost": 2,
+      "requires": "tech_coh_base",
+      "passiveEffects": { "cohesion": 2 },
+      "lossDampening": { "cohesion": 0.15 }
+    },
+    {
+      "id": "tech_coh_ethics",
+      "branch": "cohesion",
+      "tier": 3,
+      "slot": "left",
+      "icon": "cosmic_ethics",
+      "name": "跨文化深空倫理教育",
+      "description": "每回合凝聚 +3，深空回響事件檢定成功率 +15%",
+      "cost": 2,
+      "requires": "tech_coh_consensus",
+      "passiveEffects": { "cohesion": 3 },
+      "gambleModifier": {
+        "stages": ["cosmic_echo"],
+        "delta": 0.15,
+        "note": "深空共識韌性 +15%"
+      }
+    },
+    {
+      "id": "tech_coh_neural_theory",
+      "branch": "cohesion",
+      "tier": 3,
+      "slot": "right",
+      "icon": "neural_theory",
+      "name": "神經共鳴基礎學",
+      "description": "每回合訊號 +1，解鎖「集體意識同步網路」前置理論",
+      "cost": 2,
+      "requires": "tech_coh_consensus",
+      "passiveEffects": { "signal": 1 }
+    },
+    {
+      "id": "tech_coh_sync_net",
+      "branch": "cohesion",
+      "tier": 4,
+      "slot": "right",
+      "icon": "sync_network",
+      "name": "集體意識同步網路",
+      "description": "每回合凝聚 +4、訊號 +2，但群體盲點使生物事件失敗率 +8%",
+      "cost": 3,
+      "requires": "tech_coh_neural_theory",
+      "passiveEffects": { "cohesion": 4, "signal": 2 },
+      "gambleModifier": {
+        "stages": ["biological"],
+        "delta": -0.08,
+        "note": "思維單一化風險 -8%"
+      }
+    }
+  ]
+}

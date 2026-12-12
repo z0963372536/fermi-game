@@ -1,0 +1,27 @@
+{
+  "name": "fermi-game",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "test": "npx tsc --ignoreConfig --types node --outDir .test-dist --module commonjs --esModuleInterop --resolveJsonModule --target es2022 --skipLibCheck src/engine/gameEngine.test.ts && node -e \"require('fs').writeFileSync('.test-dist/package.json','{\\\"type\\\":\\\"commonjs\\\"}')\" && node --test .test-dist/engine/gameEngine.test.js",
+    "sim": "npx tsc --ignoreConfig --types node --outDir .test-dist --module commonjs --esModuleInterop --resolveJsonModule --target es2022 --skipLibCheck src/engine/simulateBalance.ts && node -e \"require('fs').writeFileSync('.test-dist/package.json','{\\\"type\\\":\\\"commonjs\\\"}')\" && node .test-dist/engine/simulateBalance.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "balance": {
+    "genesisSteps": 5,
+    "sapienceThreshold": 5,
+    "initialSignal": 0,
+    "initialEnergy": 52,
+    "initialEcology": 38,
+    "initialCohesion": 30,
+    "genesisEntropy": {
+      "energy": -1,
+      "ecology": -2
+    },
+    "eraEntropy": {
+      "1": {
+        "energy": -3,
+        "ecology": -6,
+        "cohesion": -7,
+        "note": "基礎文明維持 -3⚡ -6🌿 -7🤝"
+      },
+      "2": {
+        "energy": -3,
+        "ecology": -7,
+        "cohesion": -9,
+        "note": "工業擴張代價 -3⚡ -7🌿 -9🤝"
+      },
+      "3": {
+        "energy": -5,
+        "ecology": -9,
+        "cohesion": -10,
+        "note": "高階文明維持耗損 -5⚡ -9🌿 -10🤝"
+      },
+      "4": {
+        "energy": -7,
+        "ecology": -11,
+        "cohesion": -12,
+        "note": "終局熵增臨界 -7⚡ -11🌿 -12🤝"
+      }
+    }
+  },
+  "stars": [
+    {
+      "starType": "sun_like",
+      "starLabel": "G 型類太陽恆星",
+      "traitDescription": "輻射穩定且宜居帶寬廣，各項初期資源均衡。",
+      "difficultyScore": 0,
+      "initialEffects": {
+        "energy": 10,
+        "ecology": 4
+      },
+      "compatiblePlanetTypes": [
+        "terran",
+        "oceanic",
+        "jungle",
+        "arid",
+        "frozen"
+      ],
+      "stageWeightMultipliers": {},
+      "initialNote": "類太陽穩定輻射（能源 +10, 生態 +4）"
+    },
+    {
+      "starType": "red_dwarf",
+      "starLabel": "M 型紅矮星（潮汐鎖定）",
+      "traitDescription": "恆星壽命極長，但頻繁的超級耀斑容易摧毀早期電網。",
+      "difficultyScore": 1,
+      "initialEffects": {
+        "energy": 5
+      },
+      "initialNote": "紅矮星近軌潮汐熱能（能源 +5）",
+      "compatiblePlanetTypes": [
+        "arid",
+        "volcanic",
+        "oceanic",
+        "terran"
+      ],
+      "stageWeightMultipliers": {
+        "astronomical": 1.8
+      }
+    },
+    {
+      "starType": "orange_dwarf",
+      "starLabel": "K 型橙矮星",
+      "traitDescription": "低紫外線環境有利於生態演替，初期生態穩定度較高。",
+      "difficultyScore": 0,
+      "initialEffects": {
+        "energy": 6,
+        "ecology": 8
+      },
+      "initialNote": "橙矮星溫和恆定光譜（能源 +6, 生態 +8）",
+      "compatiblePlanetTypes": [
+        "terran",
+        "jungle",
+        "oceanic",
+        "frozen"
+      ],
+      "stageWeightMultipliers": {}
+    },
+    {
+      "starType": "blue_giant",
+      "starLabel": "O/B 型藍巨星（高輻射高難度）",
+      "traitDescription": "恆星能量極高但紫外線致命，生態圈每回合持續承受輻射侵蝕。",
+      "difficultyScore": 2,
+      "initialEffects": {
+        "energy": 8,
+        "ecology": -14,
+        "cohesion": -4
+      },
+      "initialNote": "藍巨星高能高輻射（能源 +8, 生態 -14, 凝聚 -4）",
+      "passiveEffects": {
+        "ecology": -1
+      },
+      "passiveNote": "藍巨星強紫外線 -1🌿",
+      "compatiblePlanetTypes": [
+        "arid",
+        "volcanic",
+        "oceanic"
+      ],
+      "stageWeightMultipliers": {
+        "astronomical": 1.8
+      }
+    },
+    {
+      "starType": "binary_star",
+      "starLabel": "雙星系統（軌道攝動高難度）",
+      "traitDescription": "雙重引力造成劇烈季節交替與社會動盪，初期生態與凝聚偏低。",
+      "difficultyScore": 2,
+      "initialEffects": {
+        "ecology": -10,
+        "cohesion": -10
+      },
+      "initialNote": "雙星引力攝動（生態 -10, 凝聚 -10）",
+      "passiveEffects": {
+        "cohesion": -1
+      },
+      "passiveNote": "雙星季節劇變 -1🤝",
+      "compatiblePlanetTypes": [
+        "arid",
+        "frozen",
+        "volcanic",
+        "terran"
+      ],
+      "stageWeightMultipliers": {
+        "biological": 1.6
+      }
+    },
+    {
+      "starType": "rogue_planet",
+      "starLabel": "流浪冰封行星（極寒地獄開局）",
+      "traitDescription": "被逐出恆星系的孤兒行星，僅靠地熱維生，能源極度匱乏。",
+      "difficultyScore": 3,
+      "initialEffects": {
+        "energy": -15,
+        "ecology": -8,
+        "cohesion": 6
+      },
+      "initialNote": "流浪冰封行星（能源 -15, 生態 -8, 凝聚 +6）",
+      "passiveEffects": {
+        "energy": -1
+      },
+      "passiveNote": "流浪行星嚴寒 -1⚡",
+      "compatiblePlanetTypes": [
+        "frozen",
+        "volcanic"
+      ],
+      "stageWeightMultipliers": {
+        "technological": 1.6
+      }
+    }
+  ],
+  "planetTypes": {
+    "terran": {
+      "label": "溫帶海洋類地星",
+      "description": "具備均衡大陸與溫和海洋，是最適合早期文明與社會凝聚的搖籃。",
+      "tagLabel": "🌍 溫帶類地星",
+      "tagCategory": "celestial",
+      "difficultyScore": 0,
+      "initialEffects": {
+        "energy": 6,
+        "ecology": 6,
+        "cohesion": 5
+      },
+      "initialNote": "溫帶類地地貌（能源 +6, 生態 +6, 凝聚 +5）",
+      "passiveEffects": {
+        "cohesion": 1
+      },
+      "passiveNote": "類地宜居 +1🤝"
+    },
+    "oceanic": {
+      "label": "深海群島行星",
+      "description": "90% 地表為液態海洋，潮汐與氘核能源豐沛，但島嶼隔離使社會較為分散。",
+      "tagLabel": "🌊 深海群島星",
+      "tagCategory": "celestial",
+      "difficultyScore": 0,
+      "initialEffects": {
+        "energy": 8,
+        "ecology": 10,
+        "cohesion": -6
+      },
+      "initialNote": "深海群島（能源 +8, 生態 +10, 凝聚 -6）",
+      "passiveEffects": {
+        "energy": 1,
+        "ecology": 1
+      },
+      "passiveNote": "海洋潮汐 +1⚡ +1🌿"
+    },
+    "arid": {
+      "label": "乾旱沙丘行星",
+      "description": "沙漠廣布且太陽能極佳，但水資源稀缺導致生態脆弱與資源競爭激烈。",
+      "tagLabel": "🏜️ 乾旱沙丘星",
+      "tagCategory": "risk",
+      "difficultyScore": 1,
+      "initialEffects": {
+        "energy": 12,
+        "ecology": -12,
+        "cohesion": -5
+      },
+      "initialNote": "乾旱沙丘（能源 +12, 生態 -12, 凝聚 -5）",
+      "passiveEffects": {
+        "energy": 1,
+        "ecology": -1
+      },
+      "passiveNote": "沙丘日照 +1⚡ -1🌿"
+    },
+    "frozen": {
+      "label": "冰川凍原行星",
+      "description": "酷寒地表使能源開採困難，但極端環境迫使文明高度團結求生。",
+      "tagLabel": "❄️ 冰川凍原星",
+      "tagCategory": "risk",
+      "difficultyScore": 1,
+      "initialEffects": {
+        "energy": -10,
+        "ecology": -8,
+        "cohesion": 12
+      },
+      "initialNote": "冰川凍原（能源 -10, 生態 -8, 凝聚 +12）",
+      "passiveEffects": {
+        "energy": -1,
+        "cohesion": 1
+      },
+      "passiveNote": "凍原互助 -1⚡ +1🤝"
+    },
+    "volcanic": {
+      "label": "高熱地熱行星",
+      "description": "地殼活動劇烈提供極高地熱儲備，但火山氣體持續壓迫生態平衡。",
+      "tagLabel": "🌋 高熱地熱星",
+      "tagCategory": "celestial",
+      "difficultyScore": 1,
+      "initialEffects": {
+        "energy": 18,
+        "ecology": -14,
+        "cohesion": 2
+      },
+      "initialNote": "高熱地熱（能源 +18, 生態 -14, 凝聚 +2）",
+      "passiveEffects": {
+        "energy": 2,
+        "ecology": -1
+      },
+      "passiveNote": "地熱豐沛 +2⚡ -1🌿"
+    },
+    "jungle": {
+      "label": "翡翠巨林行星",
+      "description": "覆蓋巨型原始森林與高氧大氣，生態極其強韌，但茂密地貌阻礙早期電網鋪設。",
+      "tagLabel": "🌴 翡翠巨林星",
+      "tagCategory": "celestial",
+      "difficultyScore": 0,
+      "initialEffects": {
+        "energy": 0,
+        "ecology": 14,
+        "cohesion": -2
+      },
+      "initialNote": "茂密生態（生態 +14, 凝聚 -2）",
+      "passiveEffects": {
+        "ecology": 1
+      },
+      "passiveNote": "巨林氧氣 +1🌿"
+    }
+  },
+  "galaxySectors": [
+    {
+      "sector": "獵戶臂 · 航海家一號航道",
+      "onVoyager": true,
+      "weight": 2
+    },
+    {
+      "sector": "英仙臂 · 外圍旋臂帶",
+      "onVoyager": false,
+      "weight": 1
+    },
+    {
+      "sector": "船底座-人馬臂 · 恆星搖籃區",
+      "onVoyager": false,
+      "weight": 1
+    },
+    {
+      "sector": "銀心外圍 · 球狀星團帶",
+      "onVoyager": false,
+      "weight": 1
+    },
+    {
+      "sector": "麥哲倫雲外緣 · 深空孤島",
+      "onVoyager": false,
+      "weight": 1
+    }
+  ],
+  "species": [
+    {
+      "id": "mammal",
+      "icon": "🐾",
+      "name": "靈長／群居哺乳類",
+      "taxonomy": "脊索動物門 · 哺乳綱",
+      "tagline": "高度共情與語言協作，擅長建立大型社會網路",
+      "traitDescription": "文明開局 凝聚 +12、生態 +4、能源 -4，且每回合被動 凝聚 +1。",
+      "statBonuses": {
+        "cohesion": 12,
+        "ecology": 4,
+        "energy": -4
+      },
+      "requiredFlags": [
+        "phylum_chordata",
+        "class_endotherm"
+      ],
+      "flag": "species_mammal",
+      "tagLabel": "🐾 哺乳綱文明",
+      "passiveEffects": {
+        "cohesion": 1
+      },
+      "passiveNote": "哺乳共情 +1🤝"
+    },
+    {
+      "id": "avian",
+      "icon": "🦅",
+      "name": "高空羽族／恐爪龍裔",
+      "taxonomy": "脊索動物門 · 鳥綱",
+      "tagline": "三維空間感與輕量化骨骼，天生渴望征服天空與軌道",
+      "traitDescription": "文明開局 訊號 +6、凝聚 +6、生態 +2，且每回合被動 訊號 +1。",
+      "statBonuses": {
+        "signal": 6,
+        "cohesion": 6,
+        "ecology": 2
+      },
+      "requiredFlags": [
+        "phylum_chordata",
+        "class_endotherm"
+      ],
+      "flag": "species_avian",
+      "tagLabel": "🦅 鳥綱羽族文明",
+      "passiveEffects": {
+        "signal": 1
+      },
+      "passiveNote": "羽族航太 +1📡"
+    },
+    {
+      "id": "reptile",
+      "icon": "🦎",
+      "name": "變溫長壽爬行綱",
+      "taxonomy": "脊索動物門 · 爬行綱",
+      "tagline": "極低基礎代謝與跨世紀壽命，文明規劃沉穩且省能",
+      "traitDescription": "文明開局 能源 +10、生態 +6、凝聚 -4，且每回合被動 能源 +1。",
+      "statBonuses": {
+        "energy": 10,
+        "ecology": 6,
+        "cohesion": -4
+      },
+      "requiredFlags": [
+        "phylum_chordata",
+        "class_ectotherm"
+      ],
+      "flag": "species_reptile",
+      "tagLabel": "🦎 爬行綱文明",
+      "passiveEffects": {
+        "energy": 1
+      },
+      "passiveNote": "變溫節能 +1⚡"
+    },
+    {
+      "id": "cephalopod",
+      "icon": "🐙",
+      "name": "深海高壓頭足綱",
+      "taxonomy": "軟體動物門 · 頭足綱",
+      "tagline": "極致環境適應力與分散式神經，生物圈極為穩固",
+      "traitDescription": "文明開局 生態 +14、能源 +4、凝聚 -4，且每回合被動 生態 +1。",
+      "statBonuses": {
+        "ecology": 14,
+        "energy": 4,
+        "cohesion": -4
+      },
+      "requiredFlags": [
+        "phylum_mollusca"
+      ],
+      "flag": "species_cephalopod",
+      "tagLabel": "🐙 頭足綱文明",
+      "passiveEffects": {
+        "ecology": 1
+      },
+      "passiveNote": "頭足適應 +1🌿"
+    },
+    {
+      "id": "insect",
+      "icon": "🐜",
+      "name": "真社會性蜂群／蟻群",
+      "taxonomy": "節肢動物門 · 昆蟲綱",
+      "tagline": "外骨骼裝甲與高度分工的集體意識，基建效率驚人",
+      "traitDescription": "文明開局 凝聚 +14、能源 +6、生態 -6，且每回合被動 凝聚 +1。",
+      "statBonuses": {
+        "cohesion": 14,
+        "energy": 6,
+        "ecology": -6
+      },
+      "requiredFlags": [
+        "phylum_arthropoda"
+      ],
+      "flag": "species_insect",
+      "tagLabel": "🐜 昆蟲綱蜂群",
+      "passiveEffects": {
+        "cohesion": 1
+      },
+      "passiveNote": "蜂群分工 +1🤝"
+    },
+    {
+      "id": "silicon",
+      "icon": "💎",
+      "name": "耐熱矽基共生體",
+      "taxonomy": "礦物共生界 · 矽基結晶",
+      "tagline": "直接汲取地熱與輻射能，科技與能源起點極高",
+      "traitDescription": "文明開局 能源 +14、訊號 +6、凝聚 -8，且每回合被動 能源 +1、訊號 +1。",
+      "statBonuses": {
+        "energy": 14,
+        "signal": 6,
+        "cohesion": -8
+      },
+      "requiredFlags": [
+        "bio_silicon_precursor"
+      ],
+      "flag": "species_silicon",
+      "tagLabel": "💎 矽基共生文明",
+      "passiveEffects": {
+        "energy": 1,
+        "signal": 1
+      },
+      "passiveNote": "矽基共振 +1⚡ +1📡"
+    }
+  ],
+  "extraTags": {
+    "has_moon": {
+      "label": "🌕 天然衛星穩定",
+      "category": "celestial",
+      "passiveEffects": {
+        "ecology": 1
+      },
+      "passiveNote": "衛星潮汐 +1🌿"
+    },
+    "no_moon": {
+      "label": "🌑 無衛星傾角擺動",
+      "category": "risk",
+      "passiveEffects": {
+        "ecology": -1
+      },
+      "passiveNote": "傾角擺動 -1🌿"
+    },
+    "has_ring": {
+      "label": "🪐 行星環礦脈",
+      "category": "celestial"
+    },
+    "super_earth": {
+      "label": "🪨 超級地球高重力",
+      "category": "celestial"
+    },
+    "planetary_defense_grid": {
+      "label": "🛡️ 行星防禦網",
+      "category": "tech",
+      "passiveEffects": {
+        "cohesion": 2
+      },
+      "passiveNote": "防禦網 +2🤝"
+    },
+    "gene_editing_unlocked": {
+      "label": "🧬 基因編輯技術",
+      "category": "tech",
+      "passiveEffects": {
+        "ecology": 3
+      },
+      "passiveNote": "基因編輯 +3🌿"
+    },
+    "neural_link": {
+      "label": "🧠 腦機神經網路",
+      "category": "tech",
+      "passiveEffects": {
+        "cohesion": 2,
+        "signal": 2
+      },
+      "passiveNote": "腦機網路 +2🤝 +2📡"
+    },
+    "fusion_online": {
+      "label": "☀️ 商業核融合",
+      "category": "tech",
+      "passiveEffects": {
+        "energy": 3
+      },
+      "passiveNote": "核融合 +3⚡"
+    },
+    "quantum_computing": {
+      "label": "⚛️ 量子算力中心",
+      "category": "tech",
+      "passiveEffects": {
+        "signal": 3,
+        "energy": -2
+      },
+      "passiveNote": "量子算力 +3📡 -2⚡"
+    },
+    "ai_contained": {
+      "label": "🔒 AI 物理隔離",
+      "category": "tech",
+      "passiveEffects": {
+        "signal": 2
+      },
+      "passiveNote": "隔離 AI +2📡"
+    },
+    "ai_unleashed": {
+      "label": "⚠️ 超級 AI 自主權限",
+      "category": "risk",
+      "passiveEffects": {
+        "signal": 5,
+        "cohesion": -4
+      },
+      "passiveNote": "失控 AI +5📡 -4🤝"
+    },
+    "decoded_alien_math": {
+      "label": "📡 外星調變演算法",
+      "category": "cosmic",
+      "passiveEffects": {
+        "signal": 4
+      },
+      "passiveNote": "外星演算法 +4📡"
+    },
+    "dark_forest_protocol": {
+      "label": "🌲 黑暗森林靜默協議",
+      "category": "cosmic",
+      "passiveEffects": {
+        "cohesion": 3,
+        "signal": -2
+      },
+      "passiveNote": "靜默協議 +3🤝 -2📡"
+    },
+    "has_previous_graveyard": {
+      "label": "🪦 前代文明殘響",
+      "category": "cosmic"
+    },
+    "dyson_swarm_shield": {
+      "label": "☀️ 戴森微群護盾",
+      "category": "tech",
+      "passiveEffects": {
+        "energy": 5,
+        "signal": 3
+      },
+      "passiveNote": "戴森微群 +5⚡ +3📡"
+    },
+    "salvaged_blackbox": {
+      "label": "🛰️ 前代黑盒子遺產",
+      "category": "cosmic"
+    },
+    "on_voyager_path": {
+      "label": "🛰️ 航海家一號航道",
+      "category": "cosmic"
+    },
+    "pale_blue_dot_discovered": {
+      "label": "🌍 黯淡藍點共鳴",
+      "category": "cosmic",
+      "passiveEffects": {
+        "cohesion": 2,
+        "signal": 2
+      },
+      "passiveNote": "黯淡藍點 +2🤝 +2📡"
+    },
+    "predecessor_ruins": {
+      "label": "🏛️ 前代史前遺跡",
+      "category": "cosmic"
+    },
+    "bio_eukaryote": {
+      "label": "🧬 真核生物域",
+      "category": "celestial"
+    },
+    "bio_silicon_precursor": {
+      "label": "💎 矽基結晶前驅",
+      "category": "cosmic"
+    },
+    "bio_animalia": {
+      "label": "🐾 動物界運動體",
+      "category": "celestial"
+    },
+    "phylum_chordata": {
+      "label": "🦴 脊索動物門",
+      "category": "celestial"
+    },
+    "phylum_mollusca": {
+      "label": "🐚 軟體動物門",
+      "category": "celestial"
+    },
+    "phylum_arthropoda": {
+      "label": "🪲 節肢動物門",
+      "category": "celestial"
+    },
+    "class_endotherm": {
+      "label": "🔥 恆溫高代謝綱",
+      "category": "tech"
+    },
+    "class_ectotherm": {
+      "label": "🌊 變溫／水生適應綱",
+      "category": "celestial"
+    }
+  }
+}

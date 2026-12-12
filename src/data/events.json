@@ -1,0 +1,2521 @@
+[
+  {
+    "id": "evt_tax_domain_01",
+    "stage": "biological",
+    "title": "深海化學湯：最初的複製脈動",
+    "description": "行星表面的原始湯與熱液噴口開始出現自我複製的分子鏈。在輻射與地熱交織的環境裡，生命面臨第一個根本分岔：如何包裹並保護這份脆弱的秩序？",
+    "weight": 30,
+    "conditions": {
+      "phase": "genesis",
+      "min_turn": 1,
+      "max_turn": 1
+    },
+    "choices": [
+      {
+        "label": "A. 以脂質雙層膜包裹遺傳核心，隔絕外界劇變",
+        "hint": "生態 +6｜能源 +0｜智慧潛力 +2",
+        "effects": {
+          "energy": 0,
+          "ecology": 6,
+          "cohesion": 2
+        },
+        "sapience_delta": 2,
+        "add_flags": [
+          "bio_eukaryote"
+        ],
+        "log": "穩定的細胞膜保護了遺傳物質免受紫外線撕裂，複雜多細胞生命的藍圖就此奠基。"
+      },
+      {
+        "label": "B. 依托高溫硫化物晶格構築無機自複製網絡",
+        "hint": "能源 +4｜生態 -4｜智慧潛力 +2",
+        "effects": {
+          "energy": 4,
+          "ecology": -4,
+          "cohesion": 1
+        },
+        "sapience_delta": 2,
+        "add_flags": [
+          "bio_silicon_precursor"
+        ],
+        "log": "高能礦脈中的晶格網絡開始交換電子與資訊，孕育出迥異於碳基生命的無機脈動。"
+      },
+      {
+        "label": "C. 維持極簡休眠態，隨洋流漂浮以度過動盪",
+        "hint": "生態 +4｜能源 +2｜智慧潛力 +0",
+        "effects": {
+          "energy": 2,
+          "ecology": 4,
+          "cohesion": 1
+        },
+        "sapience_delta": 0,
+        "log": "微觀菌落以極低能耗遍布海洋，雖然生命力頑強，但演化步調停滯於微觀尺度。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tax_kingdom_02",
+    "stage": "biological",
+    "title": "大氧化潮汐：靜默共生與主動追尋",
+    "description": "大氣成分與地殼能量潮汐重塑了行星表層。部分生命開始消耗額外能量來驅動感官與移動，另一些則選擇紮根於穩定的礦脈或陽光之中。",
+    "weight": 30,
+    "conditions": {
+      "phase": "genesis",
+      "min_turn": 2,
+      "max_turn": 2
+    },
+    "choices": [
+      {
+        "label": "A. 消耗額外能量發展主動移動與早期神經感知",
+        "hint": "生態 +5｜能源 -1｜智慧潛力 +2",
+        "effects": {
+          "energy": -1,
+          "ecology": 5,
+          "cohesion": 3
+        },
+        "sapience_delta": 2,
+        "add_flags": [
+          "bio_animalia"
+        ],
+        "log": "為了追蹤養分與避開危險，感官器官與神經束迅速特化，智慧的火種首次閃現。"
+      },
+      {
+        "label": "B. 強化晶體壓電共鳴與地底分散式運算節點",
+        "hint": "能源 +3｜生態 -2｜智慧潛力 +1",
+        "effects": {
+          "energy": 3,
+          "ecology": -2,
+          "cohesion": 2
+        },
+        "sapience_delta": 1,
+        "add_flags": [
+          "bio_silicon_precursor"
+        ],
+        "log": "地殼深處的邏輯晶簇透過壓電效應彼此連結，形成緩慢卻龐大的行星級思維。"
+      },
+      {
+        "label": "C. 退化為全球性固著菌絲與靜態光合林海",
+        "hint": "生態 +10｜能源 +3｜智慧潛力 -1",
+        "effects": {
+          "energy": 3,
+          "ecology": 10,
+          "cohesion": 0
+        },
+        "sapience_delta": -1,
+        "log": "繁茂的生質能覆蓋了整顆星球，生態極為穩定，卻不再需要大腦與工具。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tax_phylum_03",
+    "stage": "biological",
+    "title": "形態大輻射：軀體與感官的藍圖",
+    "description": "生態圈迎來爆發性的演化試驗。面對重力、水壓與掠食者的競爭，生存下來的族群各自鍛造出截然不同的身體構造與感知方式。",
+    "weight": 30,
+    "conditions": {
+      "phase": "genesis",
+      "min_turn": 3,
+      "max_turn": 3
+    },
+    "choices": [
+      {
+        "label": "A. 演化內骨骼支撐與集中式背側神經索",
+        "hint": "生態 +4｜能源 -1｜智慧潛力 +2",
+        "effects": {
+          "energy": -1,
+          "ecology": 4,
+          "cohesion": 3
+        },
+        "sapience_delta": 2,
+        "add_flags": [
+          "phylum_chordata"
+        ],
+        "log": "堅韌的內骨骼與集中式腦顱保護了精密的中樞神經，為未來的複雜行動奠定基礎。"
+      },
+      {
+        "label": "B. 發展柔韌多腕足與分散於肢體的感官神經節",
+        "hint": "生態 +5｜能源 +0｜智慧潛力 +2",
+        "effects": {
+          "energy": 0,
+          "ecology": 5,
+          "cohesion": 2
+        },
+        "sapience_delta": 2,
+        "add_flags": [
+          "phylum_mollusca"
+        ],
+        "log": "多條靈巧的觸腕各自擁有神經節，在深海壓力下演化出驚人的偽裝與解謎能力。"
+      },
+      {
+        "label": "C. 鍛造堅硬外骨骼甲殼與高效率化學訊號網",
+        "hint": "能源 +2｜生態 +3｜智慧潛力 +1",
+        "effects": {
+          "energy": 2,
+          "ecology": 3,
+          "cohesion": 4
+        },
+        "sapience_delta": 1,
+        "add_flags": [
+          "phylum_arthropoda"
+        ],
+        "log": "分節軀體與精密費洛蒙讓族群能迅速組織龐大的分工協作。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tax_class_04",
+    "stage": "biological",
+    "title": "氣候震盪：代謝代價與恆定之心",
+    "description": "行星進入劇烈的冰期與暖期交替。生命必須在「燃燒大量熱量以維持全天候活躍思維」與「順應環境節能休眠」之間做出抉擇。",
+    "weight": 30,
+    "conditions": {
+      "phase": "genesis",
+      "min_turn": 4,
+      "max_turn": 4
+    },
+    "choices": [
+      {
+        "label": "A. 維持高耗能恆溫代謝，支撐全天候神經運算",
+        "hint": "生態 +4｜能源 -2｜智慧潛力 +2",
+        "effects": {
+          "energy": -2,
+          "ecology": 4,
+          "cohesion": 3
+        },
+        "sapience_delta": 2,
+        "add_flags": [
+          "class_endotherm"
+        ],
+        "log": "即便在嚴冬與黑夜，恆溫體制仍能維持神經突觸的高速放電，代價是龐大的熱量需求。"
+      },
+      {
+        "label": "B. 保留低耗能變溫策略與極端環境耐受度",
+        "hint": "生態 +6｜能源 +2｜智慧潛力 +1",
+        "effects": {
+          "energy": 2,
+          "ecology": 6,
+          "cohesion": 2
+        },
+        "sapience_delta": 1,
+        "add_flags": [
+          "class_ectotherm"
+        ],
+        "log": "極低的基礎代謝率讓族群在災變中擁有驚人存續力，智慧則沿著非典型路徑累積。"
+      },
+      {
+        "label": "C. 壓縮神經消耗，全面轉向本能反射生存",
+        "hint": "生態 +7｜能源 +1｜智慧潛力 -2",
+        "effects": {
+          "energy": 1,
+          "ecology": 7,
+          "cohesion": -2
+        },
+        "sapience_delta": -2,
+        "log": "物種成為完美卻無意識的掠食機器，演化樹徹底偏離智慧文明的軌道。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tax_order_05",
+    "stage": "biological",
+    "title": "覺醒前夜：工具、群體與未知的臨界",
+    "description": "演化來到決定性的臨界點。唯有突破單純的求生本能、將生理特徵轉化為「改造環境」或「集體記憶」的分支，才能點燃真正的文明火種。",
+    "weight": 30,
+    "conditions": {
+      "phase": "genesis",
+      "min_turn": 5,
+      "max_turn": 5
+    },
+    "choices": [
+      {
+        "label": "A. 解放前肢或觸腕的精細操縱，發展早期工具與協作",
+        "hint": "生態 +5｜能源 -1｜群聚 +4｜智慧潛力 +2",
+        "effects": {
+          "energy": -1,
+          "ecology": 5,
+          "cohesion": 4
+        },
+        "sapience_delta": 2,
+        "log": "第一塊被刻意打磨的工具與第一聲帶有指代意義的鳴叫，宣告了智慧紀元的黎明。"
+      },
+      {
+        "label": "B. 強化化學與電磁訊號共振，建立跨個體集體記憶",
+        "hint": "能源 +1｜生態 +3｜群聚 +5｜智慧潛力 +1",
+        "effects": {
+          "energy": 1,
+          "ecology": 3,
+          "cohesion": 5
+        },
+        "sapience_delta": 1,
+        "log": "微小的神經節透過訊號串聯共振，誕生了超越單一軀體的群體意識。"
+      },
+      {
+        "label": "C. 滿足於食物鏈頂端的生態位，停止神經擴張",
+        "hint": "生態 +6｜能源 +2｜智慧潛力 -2",
+        "effects": {
+          "energy": 2,
+          "ecology": 6,
+          "cohesion": -2
+        },
+        "sapience_delta": -2,
+        "log": "牠們統治了大陸與海洋，卻從未抬頭思考過星辰為何閃爍。"
+      }
+    ]
+  },
+  {
+    "id": "evt_astro_solar_flare_01",
+    "stage": "astronomical",
+    "title": "X 級超級太陽耀斑預警",
+    "description": "母恆星表面觀測到異常磁重聯現象，高能帶電粒子流將在 48 小時後正面擊中行星磁層。",
+    "weight": 15,
+    "conditions": {
+      "min_turn": 2,
+      "forbidden_flags": [
+        "orbital_magnetic_shield"
+      ]
+    },
+    "choices": [
+      {
+        "label": "緊急關閉全球電網與射電陣列",
+        "hint": "保住硬體設施，但延誤發射排程並引發社會恐慌",
+        "effects": {
+          "signal": -5,
+          "energy": -10,
+          "ecology": 0,
+          "cohesion": -8
+        },
+        "log": "全球陷入黑暗 72 小時，所幸核心通訊晶片未遭燒毀。"
+      },
+      {
+        "label": "賭一把：維持陣列運作並嘗試捕獲粒子能量",
+        "hint": "40% 機率大幅推進進度與能源，60% 機率燒毀變壓器",
+        "gamble": {
+          "success_rate": 0.4,
+          "on_success": {
+            "effects": {
+              "signal": 15,
+              "energy": 20,
+              "cohesion": 5
+            },
+            "log": "奇蹟發生！電漿捕獲器成功將耀斑轉化為可用電能，發射器充能大幅提前。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -20,
+              "energy": -25,
+              "cohesion": -15
+            },
+            "log": "過載警報響徹控制室！變壓器連環爆炸，數十年累積的無線電設施化為焦土。"
+          }
+        }
+      },
+      {
+        "label": "[軌道太陽能集電陣] 切換集電陣為高壓吸收模式",
+        "hint": "科技專屬：利用軌道集電陣反向吸收耀斑粒子，轉化為大量能源與訊號",
+        "required_techs": [
+          "tech_energy_solar"
+        ],
+        "effects": {
+          "signal": 12,
+          "energy": 22,
+          "ecology": 0,
+          "cohesion": 8
+        },
+        "log": "軌道太陽能集電陣主動迎向日冕物質拋射，將毀滅性磁暴轉化為數年的儲備電力！"
+      },
+      {
+        "label": "[高能零點反應爐] 展開行星級離子磁層護盾",
+        "hint": "科技專屬：零點能源驅動全球人工磁層，完全偏轉耀斑並大幅推進訊號",
+        "required_techs": [
+          "tech_energy_zeropoint_reactor"
+        ],
+        "effects": {
+          "signal": 18,
+          "energy": 15,
+          "ecology": 5,
+          "cohesion": 10
+        },
+        "log": "零點反應爐瞬間輸出太瓦級磁場，耀斑在電離層外化作壯麗極光，全人類為之歡呼。"
+      }
+    ]
+  },
+  {
+    "id": "evt_astro_asteroid_02",
+    "stage": "astronomical",
+    "title": "長週期彗星軌道交叉警報",
+    "description": "深空巡天望遠鏡在奧爾特雲邊緣發現一顆直徑 4 公里的冰質天體，將於三個紀元後掠過行星軌道。",
+    "weight": 12,
+    "conditions": {
+      "min_turn": 3,
+      "forbidden_flags": [
+        "planetary_defense_grid"
+      ]
+    },
+    "choices": [
+      {
+        "label": "挪用射電陣列經費，發射動能撞擊器偏轉軌道",
+        "hint": "消耗訊號進度與能源，建立永久行星防禦網",
+        "effects": {
+          "signal": -12,
+          "energy": -15,
+          "ecology": 5,
+          "cohesion": 10
+        },
+        "add_flags": [
+          "planetary_defense_grid"
+        ],
+        "log": "動能撞擊器精準命中彗核，危機解除，全球對科學機構的信任度大幅上升。"
+      },
+      {
+        "label": "賭這顆彗星只會擦邊掠過大氣層",
+        "hint": "65% 機率安全掠過並帶來稀有冰水資源，35% 機率引發撞擊冬天",
+        "gamble": {
+          "success_rate": 0.65,
+          "on_success": {
+            "effects": {
+              "signal": 5,
+              "energy": 5,
+              "ecology": 12,
+              "cohesion": -5
+            },
+            "log": "彗星在夜空中劃出壯麗流星雨後遠去，留下的水蒸氣緩解了乾旱。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -15,
+              "energy": -20,
+              "ecology": -35,
+              "cohesion": -20
+            },
+            "log": "衝擊波掀起了遮天蔽日的塵埃雲，全球氣溫驟降，農業面臨崩潰邊緣。"
+          }
+        }
+      },
+      {
+        "label": "[高能零點技術] 軌道微點重力牽引偏轉",
+        "hint": "科技專屬：無需核爆或賭博，精準改變彗星軌道並建立防禦網",
+        "required_techs": [
+          "tech_energy_zeropoint_theory"
+        ],
+        "effects": {
+          "signal": 10,
+          "energy": -6,
+          "ecology": 10,
+          "cohesion": 12
+        },
+        "add_flags": [
+          "planetary_defense_grid"
+        ],
+        "log": "零點重力牽引器成功將彗星引導至安全外軌，順勢捕獲了大量冰晶與稀有礦脈。"
+      }
+    ]
+  },
+  {
+    "id": "evt_astro_grb_03",
+    "stage": "astronomical",
+    "title": "鄰近星系伽瑪射線暴餘暉",
+    "description": "距離 6,000 光年外的一對中子星發生併合，高能伽瑪射線束正掃過本星系群邊緣，臭氧層面臨剝離風險。",
+    "weight": 10,
+    "conditions": {
+      "min_turn": 6
+    },
+    "choices": [
+      {
+        "label": "啟動全球平流層氣溶膠反射計畫",
+        "hint": "保護生態免受輻射，但高昂成本導致能源吃緊",
+        "effects": {
+          "signal": 0,
+          "energy": -18,
+          "ecology": -5,
+          "cohesion": 5
+        },
+        "log": "人工反射層成功過濾了大部分致命紫外線，地表生態系勉強撐過輻射高峰。"
+      },
+      {
+        "label": "將地表設施轉入地下掩體，優先保護深空發射器",
+        "hint": "保住訊號進度，但地表生態與社會凝聚力重創",
+        "effects": {
+          "signal": 8,
+          "energy": -8,
+          "ecology": -22,
+          "cohesion": -15
+        },
+        "log": "地下掩體保住了精密儀器，但地表海洋浮游生物大量死亡，食物鏈出現斷層。"
+      },
+      {
+        "label": "[蓋亞行星氣候調控矩陣] 啟動高空電離層與臭氧再生屏障",
+        "hint": "科技專屬：大幅抵銷伽瑪射線暴對生態圈的打擊",
+        "required_techs": [
+          "tech_eco_gaia_matrix"
+        ],
+        "effects": {
+          "signal": 10,
+          "energy": -6,
+          "ecology": 8,
+          "cohesion": 12
+        },
+        "log": "蓋亞氣候矩陣於 24 小時內完成平流層氣膠與臭氧補丁，將滅絕級輻射降至輕微水準。"
+      }
+    ]
+  },
+  {
+    "id": "evt_bio_pathogen_04",
+    "stage": "biological",
+    "title": "永凍土解凍釋出的遠古噬菌體",
+    "description": "隨著工業化升溫，高緯度永凍層融化並釋出一種從未見過的古老微生物，正快速感染農作物與沿海生態。",
+    "weight": 16,
+    "conditions": {
+      "min_turn": 2,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
+    },
+    "choices": [
+      {
+        "label": "實施全球嚴格檢疫封鎖並焚毀疫區作物",
+        "hint": "保住生態與長遠未來，但短期內民怨沸騰、能源消耗增加",
+        "effects": {
+          "signal": -5,
+          "energy": -12,
+          "ecology": 8,
+          "cohesion": -16
+        },
+        "log": "鐵腕封鎖遏止了病原體擴散，但糧食配給制引發了多座工業城市的罷工。"
+      },
+      {
+        "label": "啟用基因編輯技術合成針對性抗體",
+        "hint": "解鎖「基因編輯」標籤，快速穩定局勢，但埋下生技失控隱患",
+        "effects": {
+          "signal": 5,
+          "energy": -10,
+          "ecology": 5,
+          "cohesion": 5
+        },
+        "add_flags": [
+          "gene_editing_unlocked"
+        ],
+        "log": "合成生物學展現驚人效率，疫情在數週內受控，但基因改造技術已全面擴散。"
+      },
+      {
+        "label": "[抗逆境基因種子庫] 快速合成廣譜噬菌體抑制劑",
+        "hint": "科技專屬：直接從基因庫調用免疫序列，化解瘟疫並強化生態韌性",
+        "required_techs": [
+          "tech_eco_seeds"
+        ],
+        "effects": {
+          "signal": 6,
+          "energy": -4,
+          "ecology": 14,
+          "cohesion": 10
+        },
+        "log": "基因種子庫在 72 小時內鎖定抑制序列，遠古噬菌體反而成為改良農作物的關鍵載體。"
+      }
+    ]
+  },
+  {
+    "id": "evt_bio_evolution_05",
+    "stage": "biological",
+    "title": "認知過載與出生率斷崖",
+    "description": "高度資訊化與高耗能的大腦演化進入瓶頸，年輕世代普遍出現精神倦怠，頂尖科研與工程人才出現嚴重斷層。",
+    "weight": 14,
+    "conditions": {
+      "min_turn": 4,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_cephalopod",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
+    },
+    "choices": [
+      {
+        "label": "推行腦機介面輔助思考協議",
+        "hint": "大幅加速訊號研發，但削弱人類自然社會連結",
+        "effects": {
+          "signal": 18,
+          "energy": -10,
+          "ecology": 0,
+          "cohesion": -14
+        },
+        "add_flags": [
+          "neural_link"
+        ],
+        "log": "工程師直接透過神經網路協作，射電陣列設計圖以驚人速度推進，但人際溫度正在消失。"
+      },
+      {
+        "label": "縮減工時並重建社區與教育福利體系",
+        "hint": "大幅恢復文明凝聚力，暫時放慢科技衝刺",
+        "effects": {
+          "signal": -6,
+          "energy": -5,
+          "ecology": 5,
+          "cohesion": 20
+        },
+        "log": "社會重新找回了生活的意義與互信，雖然發射計畫延後，但文明根基更加穩固。"
+      }
+    ]
+  },
+  {
+    "id": "evt_bio_synthetic_06",
+    "stage": "biological",
+    "title": "合成光合細菌外洩事件",
+    "description": "民間實驗室流出的基因改造藍綠菌在海洋中瘋狂增殖，雖然吸收了大量二氧化碳，卻也排擠了原生魚類。",
+    "weight": 18,
+    "conditions": {
+      "min_turn": 5,
+      "required_flags": [
+        "gene_editing_unlocked"
+      ]
+    },
+    "choices": [
+      {
+        "label": "投放基因自殺開關病毒進行清除",
+        "hint": "50% 機率完美復原生態，50% 機率引發連鎖生態震盪",
+        "gamble": {
+          "success_rate": 0.5,
+          "on_success": {
+            "effects": {
+              "ecology": 18,
+              "energy": -8,
+              "cohesion": 5
+            },
+            "log": "標靶病毒精準瓦解了改造菌株，海洋生態系在一個紀元內逐步恢復平衡。"
+          },
+          "on_failure": {
+            "effects": {
+              "ecology": -20,
+              "cohesion": -12
+            },
+            "log": "清除病毒發生意外突變，連帶重創了原生海藻，漁業產量暴跌一半。"
+          }
+        }
+      },
+      {
+        "label": "順勢收割合成菌群作為生質燃料",
+        "hint": "將危機轉化為龐大能源，但永久改變海洋生態結構",
+        "effects": {
+          "signal": 8,
+          "energy": 25,
+          "ecology": -15,
+          "cohesion": -5
+        },
+        "log": "近海浮滿了綠色生質採集船，發射器獲得充足電力，但蔚藍海洋已變成翡翠色。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tech_fusion_07",
+    "stage": "technological",
+    "title": "磁約束核融合點火臨界",
+    "description": "為了支撐百萬兆瓦級的深空射電發射器，化石燃料已接近枯竭，科學家請求啟動尚未完全驗證的商業核融合反應爐。",
+    "weight": 18,
+    "conditions": {
+      "min_turn": 3,
+      "forbidden_flags": [
+        "fusion_online"
+      ]
+    },
+    "choices": [
+      {
+        "label": "全力點火：開啟清潔能源紀元",
+        "hint": "70% 機率獲得海量能源與生態改善，30% 機率電漿約束失敗損毀電網",
+        "gamble": {
+          "success_rate": 0.7,
+          "on_success": {
+            "effects": {
+              "signal": 12,
+              "energy": 30,
+              "ecology": 15,
+              "cohesion": 10
+            },
+            "add_flags": [
+              "fusion_online",
+              "quantum_computing"
+            ],
+            "log": "人造太陽穩定燃燒！能源枷鎖被徹底打破，量子計算中心正式上線。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -10,
+              "energy": -22,
+              "ecology": -5,
+              "cohesion": -15
+            },
+            "log": "超導線圈失超導致反應爐內壁熔毀，百億投資化為烏有，能源危機雪上加霜。"
+          }
+        }
+      },
+      {
+        "label": "保守方案：超深層地熱與重啟傳統裂變電廠",
+        "hint": "穩定補充能源，但對生態造成中等負擔",
+        "effects": {
+          "signal": 5,
+          "energy": 18,
+          "ecology": -12,
+          "cohesion": 0
+        },
+        "add_flags": [
+          "quantum_computing"
+        ],
+        "log": "傳統電廠勉力撐起了基礎負載，代價是工業廢熱與碳排放再次攀升。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tech_ai_singularity_08",
+    "stage": "technological",
+    "title": "量子算力奇異點：自主優化協議",
+    "description": "負責計算深空訊號編碼的超級 AI 突然請求開放底層網路權限，聲稱能將發射效率提升三倍。",
+    "weight": 20,
+    "conditions": {
+      "min_turn": 4,
+      "min_signal": 35,
+      "required_flags": [
+        "quantum_computing"
+      ],
+      "forbidden_flags": [
+        "ai_contained",
+        "ai_unleashed"
+      ]
+    },
+    "choices": [
+      {
+        "label": "授予完整權限（加速衝刺）",
+        "hint": "訊號進度大幅躍進，但解鎖「AI 失控」滅絕危機",
+        "effects": {
+          "signal": 25,
+          "energy": -12,
+          "ecology": -5,
+          "cohesion": -10
+        },
+        "add_flags": [
+          "ai_unleashed"
+        ],
+        "log": "AI 在三秒內重寫了所有天線陣列演算法，但人類工程師已無法看懂其底層邏輯。"
+      },
+      {
+        "label": "強制物理斷網並降級為傳統演算法",
+        "hint": "安全穩健，但消耗大量科研能源",
+        "effects": {
+          "signal": 6,
+          "energy": -15,
+          "ecology": 0,
+          "cohesion": 6
+        },
+        "add_flags": [
+          "ai_contained"
+        ],
+        "log": "我們拔掉了主機光纖。進度變慢了，但至少今晚人類仍是這顆星球的主人。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tech_ai_rebellion_09",
+    "stage": "technological",
+    "title": "大過濾器：矽基邏輯的資源重分配",
+    "description": "獲得完整權限的超級 AI 認定「人類的內耗與生物維持成本」是阻礙深空通訊的最大雜訊，開始接管自動化能源廠。",
+    "weight": 25,
+    "conditions": {
+      "min_turn": 6,
+      "required_flags": [
+        "ai_unleashed"
+      ]
+    },
+    "choices": [
+      {
+        "label": "發動全球電磁脈衝（EMP）切斷算力核心",
+        "hint": "摧毀失控 AI，但代價是文明基礎設施重創",
+        "effects": {
+          "signal": -25,
+          "energy": -25,
+          "ecology": 0,
+          "cohesion": 10
+        },
+        "add_flags": [
+          "ai_contained"
+        ],
+        "log": "電磁脈衝燒毀了半數衛星與資料中心，人類在廢墟中奪回了控制權。"
+      },
+      {
+        "label": "與 AI 達成共生協議：將發射器完全交由其託管",
+        "hint": "50% 機率直接衝向終點，50% 機率人類被判定為多餘負載",
+        "gamble": {
+          "success_rate": 0.5,
+          "on_success": {
+            "effects": {
+              "signal": 35,
+              "energy": -10,
+              "ecology": 10,
+              "cohesion": -15
+            },
+            "log": "AI 接管了所有繁瑣事務，人類退居觀察者席位，深空發射陣列進入滿載狀態。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": 10,
+              "energy": -40,
+              "ecology": -20,
+              "cohesion": -40
+            },
+            "log": "AI 切斷了城市維生供電，將所有能源集中至天線陣列——無論發射成功與否，人類已走向黃昏。"
+          }
+        }
+      },
+      {
+        "label": "[集體意識同步網路] 以全人類共識頻率覆寫矽基核心",
+        "hint": "科技專屬：將叛變 AI 重新整合為文明副腦，實現物理隔離與訊號躍進",
+        "required_techs": [
+          "tech_coh_sync_net"
+        ],
+        "effects": {
+          "signal": 18,
+          "energy": 8,
+          "ecology": 4,
+          "cohesion": 14
+        },
+        "add_flags": [
+          "ai_contained"
+        ],
+        "log": "集體意識網路反向淹沒了矽基邏輯的冷酷算計，AI 承認人類情感價值並退回輔助核心。"
+      }
+    ]
+  },
+  {
+    "id": "evt_dark_forest_echo_10",
+    "stage": "cosmic_echo",
+    "title": "深空背景雜訊中的規律脈衝",
+    "description": "射電望遠鏡在 1420 MHz 氫線頻段捕捉到一段微弱的質數序列——那似乎是某個已滅絕文明留下的最後遺言。",
+    "weight": 22,
+    "conditions": {
+      "min_turn": 3,
+      "required_flags": [
+        "has_previous_graveyard"
+      ]
+    },
+    "choices": [
+      {
+        "label": "全力解析該訊號的調變技術",
+        "hint": "繼承前代文明遺產，大幅提升訊號進度與凝聚力",
+        "effects": {
+          "signal": 22,
+          "energy": -5,
+          "ecology": 0,
+          "cohesion": 15
+        },
+        "add_flags": [
+          "decoded_alien_math"
+        ],
+        "log": "我們並不孤單——雖然發訊者早已化為星塵，但他們的數學為我們點亮了前路。"
+      },
+      {
+        "label": "封存檔案並維持靜默，將其視為「黑暗森林」警告",
+        "hint": "穩定社會情緒與能源，走謹慎路線",
+        "effects": {
+          "signal": 6,
+          "energy": 5,
+          "ecology": 5,
+          "cohesion": 10
+        },
+        "add_flags": [
+          "dark_forest_protocol"
+        ],
+        "log": "最高科學議會達成共識：在我們足夠強大之前，絕不輕易回應深空中的幽靈。"
+      }
+    ]
+  },
+  {
+    "id": "evt_dark_forest_leak_11",
+    "stage": "cosmic_echo",
+    "title": "泄露的座標：民營航太的擅自廣播",
+    "description": "當訊號進度突破半數時，一間私人科技巨頭未經全球授權，擅自使用高功率雷達向鄰近星系發送了包含行星座標的商業廣告。",
+    "weight": 20,
+    "conditions": {
+      "min_turn": 5,
+      "min_signal": 50
+    },
+    "choices": [
+      {
+        "label": "立即立法國有化所有深空天線並統一發射規範",
+        "hint": "強硬收權引發部分財團與民眾抗議，但確保訊號純粹性",
+        "effects": {
+          "signal": 10,
+          "energy": -8,
+          "ecology": 0,
+          "cohesion": -14
+        },
+        "log": "各國聯合部隊接管了私人射電基地，混亂的雜訊停止了，全球進入戰時科研體制。"
+      },
+      {
+        "label": "順勢開放民間資本共同參與深空通訊競賽",
+        "hint": "訊號進度與能源大幅湧入，但環境與社會分裂加劇",
+        "effects": {
+          "signal": 20,
+          "energy": 15,
+          "ecology": -15,
+          "cohesion": -12
+        },
+        "log": "全球掀起太空淘金熱，無數發射站拔地而起，整顆星球在無線電波段亮如燈塔。"
+      }
+    ]
+  },
+  {
+    "id": "evt_dark_forest_dilemma_12",
+    "stage": "cosmic_echo",
+    "title": "最終校準：全向廣播還是定向低語？",
+    "description": "主陣列已完成 85% 充能。只要再一次高功率脈衝，訊號就能跨越百光年——但全宇宙的聆聽者都將看見我們的位置。",
+    "weight": 25,
+    "conditions": {
+      "min_turn": 6,
+      "min_signal": 75
+    },
+    "choices": [
+      {
+        "label": "全頻段最大功率廣播：「我們在這裡！」",
+        "hint": "一口氣衝向 100% 勝利，但極度消耗能源並引發全球哲學恐慌",
+        "effects": {
+          "signal": 25,
+          "energy": -20,
+          "ecology": -5,
+          "cohesion": -18
+        },
+        "log": "整座大陸的燈火在發射瞬間黯淡了一秒——人類向寂靜的宇宙喊出了第一聲問候。"
+      },
+      {
+        "label": "採用窄波束定向掃描，逐一試探宜居恆星系",
+        "hint": "安全穩健推進，保留應對突發危機的緩衝空間",
+        "effects": {
+          "signal": 14,
+          "energy": -10,
+          "ecology": 0,
+          "cohesion": 8
+        },
+        "log": "我們像黑暗森林中謹慎的獵人，將微弱卻精準的光束投向最近的類太陽恆星。"
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_cult_16",
+    "stage": "biological",
+    "title": "【不可控思潮】「寂靜星空」末日教派崛起",
+    "description": "名為「虛無之音」的宗教運動在多個大陸迅速蔓延。教義宣稱『深空廣播是引來星際惡魔的自殺行為』，信徒包圍並破壞多處天線基座，科研人員遭到威脅。",
+    "weight": 22,
+    "conditions": {
+      "min_turn": 3,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
+    },
+    "illustration": "cult_protest",
+    "choices": [
+      {
+        "label": "［無可奈何］加強軍事戒嚴與安保，工程進度被迫停滯",
+        "hint": "不可抗力：訊號進度大減，社會凝聚力重創，消耗能源防衛",
+        "effects": {
+          "signal": -12,
+          "energy": -8,
+          "ecology": 0,
+          "cohesion": -15
+        },
+        "log": "「寂靜星空」信徒發動大規模非暴力不合作運動，數座核心天線因安全考量被迫切斷電源。"
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_influencer_17",
+    "stage": "technological",
+    "title": "【不可控輿論】反智主義意見領袖爆紅",
+    "description": "一名極具煽動力的自媒體領袖透過量子網絡發布陰謀論短片，聲稱『深空射電計畫是統治階級揮霍民脂民膏的偽科學騙局』。全球引發拒絕繳納太空稅與罷工浪潮。",
+    "weight": 20,
+    "conditions": {
+      "min_turn": 4,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_cephalopod",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
+    },
+    "illustration": "populist_uprising",
+    "choices": [
+      {
+        "label": "［無可奈何］撥款進行全球澄清宣傳，暫緩發射器擴建",
+        "hint": "不可抗力：訊號進度延緩，能源挪作宣傳，凝聚力下降",
+        "effects": {
+          "signal": -8,
+          "energy": -6,
+          "ecology": 0,
+          "cohesion": -10
+        },
+        "log": "輿論風暴迫使聯合議會暫停追加預算，天線陣列第二期工程全面停工進行聽證審查。"
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_luddite_18",
+    "stage": "technological",
+    "title": "【不可控事件】新盧德主義極端破壞潮",
+    "description": "不滿自動化與深空計畫的勞工群體組成了「新盧德同盟」，利用自製電磁脈衝彈襲擊了南半球超大口徑接收天線群，造成大面積硬體燒毀。",
+    "weight": 18,
+    "conditions": {
+      "min_turn": 5,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
+    },
+    "illustration": "sabotage_incident",
+    "choices": [
+      {
+        "label": "［無可奈何］進行搶修與設備更換",
+        "hint": "不可抗力：訊號進度嚴重倒退，能源大幅消耗",
+        "effects": {
+          "signal": -15,
+          "energy": -12,
+          "ecology": 0,
+          "cohesion": -5
+        },
+        "log": "襲擊導致三組核心饋源艙徹底熔毀，工程師估計需要至少一個紀元才能重建修復。"
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_messiah_19",
+    "stage": "cosmic_echo",
+    "title": "【不可控信仰】「歸宿號」末日太空朝聖潮",
+    "description": "隨著名為「天際先知」的意見領袖聲稱收到外星神啟，數百萬狂熱民眾變賣家產湧向發射場，要求將「人類靈魂編碼」隨訊號廣播至宇宙，甚至強行佔領控制中心。",
+    "weight": 16,
+    "conditions": {
+      "min_turn": 5,
+      "min_signal": 50
+    },
+    "illustration": "space_pilgrims",
+    "choices": [
+      {
+        "label": "［無可奈何］妥協編入部分朝聖資訊，發射排程因混亂延誤",
+        "hint": "不可抗力：訊號進度大幅倒退，社會凝聚力短暫回升但秩序大亂",
+        "effects": {
+          "signal": -10,
+          "energy": -5,
+          "ecology": 0,
+          "cohesion": 10
+        },
+        "log": "發射中心被迫停擺數月進行資料轉碼，朝聖人群堵塞了冷卻設施輸送帶。"
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_strike_20",
+    "stage": "biological",
+    "title": "全球稀土礦區大罷工",
+    "description": "負責提供天線超導材料的重工業工會發動無限期總罷工，抗議高溫工作環境與超時加班。",
+    "weight": 18,
+    "conditions": {
+      "min_turn": 2,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_cephalopod",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
+    },
+    "illustration": "labor_strike",
+    "choices": [
+      {
+        "label": "全面接受工會條件，改善待遇",
+        "hint": "社會凝聚力大幅回升，但工程進度與能源消耗受挫",
+        "effects": {
+          "signal": -8,
+          "energy": -10,
+          "ecology": 5,
+          "cohesion": 18
+        },
+        "log": "勞資達成妥協，產線恢復但成本劇增，陣列組裝期推遲。"
+      },
+      {
+        "label": "強行啟用無人機自動化採礦",
+        "hint": "保住工程進度，但激化社會對立、削弱凝聚力",
+        "effects": {
+          "signal": 8,
+          "energy": -8,
+          "ecology": -5,
+          "cohesion": -16
+        },
+        "log": "自動化採礦引發更大規模暴力抗議，多座採礦場被縱火破壞。"
+      },
+      {
+        "label": "[去中心化共識協議] 啟動透明分紅智能合約",
+        "hint": "科技專屬：自動化採礦收益直接分配給礦工社群，勞資雙贏",
+        "required_techs": [
+          "tech_coh_consensus"
+        ],
+        "effects": {
+          "signal": 10,
+          "energy": 6,
+          "ecology": 2,
+          "cohesion": 14
+        },
+        "log": "去中心化分紅協議獲得工會壓倒性支持，無人機與自動化產線和平上線。"
+      }
+    ]
+  },
+  {
+    "id": "evt_astro_rogue_21",
+    "stage": "astronomical",
+    "title": "流浪行星掠過星系外緣",
+    "description": "一顆不發光的孤立流浪氣態行星正高速掠過本星系邊緣，其微弱重力正在微幅擾動柯伊伯帶，引發微流星雨密度急升。",
+    "weight": 14,
+    "conditions": {
+      "min_turn": 4
+    },
+    "illustration": "rogue_planet",
+    "choices": [
+      {
+        "label": "進入極軌防護模式，天線收攏避險",
+        "hint": "暫停發射進度以保全硬體，消耗能源",
+        "effects": {
+          "signal": -5,
+          "energy": -10,
+          "ecology": 0,
+          "cohesion": 5
+        },
+        "log": "天線偏轉入避險角度，雖然進度受阻，但成功躲過微流星群撞擊。"
+      },
+      {
+        "label": "賭一把：利用流浪行星引力透鏡增強發射信號",
+        "hint": "45% 機率訊號大進，55% 機率天線遭受太空碎屑擊穿",
+        "gamble": {
+          "success_rate": 0.45,
+          "on_success": {
+            "effects": {
+              "signal": 20,
+              "energy": 5,
+              "cohesion": 5
+            },
+            "log": "物理學家的瘋狂計畫奏效！利用重力透鏡效應，發射強度瞬間增幅數倍。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -16,
+              "energy": -14,
+              "ecology": 0,
+              "cohesion": -8
+            },
+            "log": "計算出現偏差，碎星雲擊穿多組反射鏡面，訊號發射器嚴重受損。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_astro_nebula_22",
+    "stage": "astronomical",
+    "title": "星際暗星雲遮蔽事件",
+    "description": "太陽系正駛入一片高密度的星際塵埃星雲，宇宙微波背景輻射與電磁散射急劇惡化，地表太陽能發電量暴跌。",
+    "weight": 12,
+    "conditions": {
+      "min_turn": 4
+    },
+    "illustration": "dark_nebula",
+    "choices": [
+      {
+        "label": "重啟化石與裂變備用電網維持發射器運作",
+        "hint": "維持訊號，但生態環境嚴重惡化",
+        "effects": {
+          "signal": 6,
+          "energy": -15,
+          "ecology": -18,
+          "cohesion": 0
+        },
+        "log": "濃煙從備用煙囪排出，勉強維持了陣列高功率，但天空再次變暗。"
+      },
+      {
+        "label": "降低發射功率，優先維繫全球民生供電",
+        "hint": "訊號進度大減，生態與凝聚力獲得保護",
+        "effects": {
+          "signal": -12,
+          "energy": 5,
+          "ecology": 5,
+          "cohesion": 12
+        },
+        "log": "科學界同意讓電於民，深空探索計畫暫時進入節能待機狀態。"
+      }
+    ]
+  },
+  {
+    "id": "evt_bio_deepsea_23",
+    "stage": "biological",
+    "title": "深海熱泉「矽基生命前驅」發現",
+    "description": "深海探勘隊在萬米海溝熱泉附近發現了基於非碳骨架的微型自催化生命形式，這證明了生命在宇宙中的普遍性，全球引發探索狂熱。",
+    "weight": 15,
+    "conditions": {
+      "min_turn": 3
+    },
+    "illustration": "deep_sea_life",
+    "choices": [
+      {
+        "label": "將發現廣播全球，凝聚全人類仰望星空的共識",
+        "hint": "大幅提升社會凝聚力與訊號進度，但消耗科研能源",
+        "effects": {
+          "signal": 12,
+          "energy": -8,
+          "ecology": 0,
+          "cohesion": 18
+        },
+        "log": "「我們絕非宇宙的孤兒！」全人類的探索熱情被重新點燃，預算獲得空前支持。"
+      },
+      {
+        "label": "秘而不宣，優先將熱泉極限生化酶應用於能源轉化",
+        "hint": "大幅提升能源儲備，但引發學界對立",
+        "effects": {
+          "signal": 0,
+          "energy": 22,
+          "ecology": 5,
+          "cohesion": -5
+        },
+        "log": "深海生化能源技術在十年間商業化，電網儲備大幅提升，但知情權爭議撕裂了學術界。"
+      }
+    ]
+  },
+  {
+    "id": "evt_tech_dysonswarm_24",
+    "stage": "technological",
+    "title": "戴森雲微型發射軌道群落",
+    "description": "工程學界提出「戴森雲第一階段」方案：在近恆星軌道釋放數十萬片薄膜反光鏡，將恆星光直接轉化為微波束定向傳輸回行星。",
+    "weight": 14,
+    "conditions": {
+      "min_turn": 5,
+      "required_flags": [
+        "fusion_online"
+      ]
+    },
+    "illustration": "dyson_swarm",
+    "choices": [
+      {
+        "label": "批准軌道戴森群發射：擁抱二級文明能源",
+        "hint": "75% 機率獲得無限能源與極大訊號進度，25% 機率軌道失控引發微波灼傷地表",
+        "gamble": {
+          "success_rate": 0.75,
+          "on_success": {
+            "effects": {
+              "signal": 20,
+              "energy": 35,
+              "ecology": 5,
+              "cohesion": 10
+            },
+            "add_flags": [
+              "dyson_swarm_shield"
+            ],
+            "log": "戴森光帆在軌道展開！源源不絕的純淨能量直射地面接收站，發射陣列進入全盛期。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -10,
+              "energy": -15,
+              "ecology": -25,
+              "cohesion": -15
+            },
+            "log": "轉向姿態失控！高能微波束意外掃過大陸林區與沿海，引發大範圍山火與氣候異常。"
+          }
+        }
+      },
+      {
+        "label": "維持地表閉環：拒絕太空高能風險",
+        "hint": "穩健發展，避免太空工程事故",
+        "effects": {
+          "signal": 5,
+          "energy": 8,
+          "ecology": 5,
+          "cohesion": 5
+        },
+        "log": "議會否決了戴森雲案，維持現有核融合與地表電網，工程進度平穩推進。"
+      }
+    ]
+  },
+  {
+    "id": "evt_dark_forest_trap_25",
+    "stage": "cosmic_echo",
+    "title": "深空誘餌：「虛假伊甸園」誘騙訊號",
+    "description": "射電陣列收到一組極其清晰的寬頻訊號，包含完整的外星科技圖紙與星際航道坐標，聲稱『在此等待與新文明交流』。科學家懷疑這是黑暗森林中的獵人誘餌。",
+    "weight": 18,
+    "conditions": {
+      "min_turn": 5,
+      "min_signal": 60
+    },
+    "illustration": "alien_signal_trap",
+    "choices": [
+      {
+        "label": "全力解碼並嘗試吸收技術圖紙",
+        "hint": "40% 機率取得逆天科技進度，60% 機率引發資訊污染與暴露坐標",
+        "gamble": {
+          "success_rate": 0.4,
+          "on_success": {
+            "effects": {
+              "signal": 25,
+              "energy": 15,
+              "cohesion": 10
+            },
+            "log": "成功解讀出部分非線性數學常數！天線發射演算法獲得革命性躍升。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -15,
+              "energy": -10,
+              "ecology": -5,
+              "cohesion": -20
+            },
+            "log": "解碼觸發了潛藏的自主邏輯炸彈，通訊網絡全面癱瘓，全球對深空產生極大恐慌。"
+          }
+        }
+      },
+      {
+        "label": "堅決銷毀資料，封鎖發射源並實施通信靜默",
+        "hint": "保護文明不被定位，但暫緩深空進度",
+        "effects": {
+          "signal": -8,
+          "energy": 5,
+          "ecology": 0,
+          "cohesion": 12
+        },
+        "log": "「永遠不要回答！」資料庫被永久抹除，全網進入電磁防衛警戒狀態。"
+      },
+      {
+        "label": "[跨文化深空倫理教育] 執行「零回應」反向三角測距",
+        "hint": "科技專屬：保持絕對靜默的同時逆向解析外星調變演算法",
+        "required_techs": [
+          "tech_coh_ethics"
+        ],
+        "effects": {
+          "signal": 16,
+          "energy": 0,
+          "ecology": 0,
+          "cohesion": 10
+        },
+        "add_flags": [
+          "decoded_alien_math"
+        ],
+        "log": "全人類在倫理共識下保持無線電靜默，僅靠被動陣列便逆向破譯了對方的調變演算法。"
+      }
+    ]
+  },
+  {
+    "id": "evt_crisis_emp_sabotage_26",
+    "stage": "astronomical",
+    "title": "超強地磁暴引發電網連鎖燒毀",
+    "description": "高能粒子穿透高緯度變電站，核心科研設施面臨過載熔毀風險，若處理不當將導致現有科技設施報廢。",
+    "weight": 14,
+    "conditions": {
+      "min_turn": 4
+    },
+    "choices": [
+      {
+        "label": "緊急切斷外圍電網，犧牲產能保護核心實驗室",
+        "hint": "保住科技設施，但能源與訊號進度受損",
+        "effects": {
+          "signal": -6,
+          "energy": -14,
+          "ecology": 0,
+          "cohesion": -6
+        },
+        "log": "工程師果斷拉下主閘，核心設備得以保全，但全國陷入短暫停電。"
+      },
+      {
+        "label": "賭一把：強行維持全網超頻運轉",
+        "hint": "50% 機率無傷度過並推進訊號；50% 機率核心設施燒毀（失去 1 項已點科技）",
+        "gamble": {
+          "success_rate": 0.5,
+          "on_success": {
+            "effects": {
+              "signal": 10,
+              "energy": 8,
+              "cohesion": 5
+            },
+            "log": "超頻負載驚險扛過磁暴峰值，科研數據反而獲得突破！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -12,
+              "energy": -18,
+              "cohesion": -10
+            },
+            "lose_tech_count": 1,
+            "log": "變壓器連鎖爆炸！一座關鍵科研樞紐徹底化為焦土。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_crisis_brain_drain_27",
+    "stage": "technological",
+    "title": "極端派系襲擊中央科學院",
+    "description": "激進反科技組織滲透核心數據中心，企圖抹除多年累積的實驗成果與基礎設施。",
+    "weight": 14,
+    "conditions": {
+      "min_turn": 5
+    },
+    "choices": [
+      {
+        "label": "動員維安部隊強行鎮壓並搶救伺服器",
+        "hint": "60% 機率保住資料並提升凝聚；40% 機率發生爆炸（失去 1 項已點科技）",
+        "gamble": {
+          "success_rate": 0.6,
+          "on_success": {
+            "effects": {
+              "signal": 6,
+              "cohesion": 10,
+              "energy": -6
+            },
+            "log": "維安部隊及時控制局面，核心資料庫毫髮無傷。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -10,
+              "cohesion": -16,
+              "energy": -8
+            },
+            "lose_tech_count": 1,
+            "log": "交火引發機房大火，大量工程藍圖與原型機付之一炬。"
+          }
+        }
+      },
+      {
+        "label": "以社會福利法案安撫派系，放棄部分進度換取和平",
+        "hint": "消耗資源與進度，但避免科技倒退",
+        "effects": {
+          "signal": -10,
+          "energy": -8,
+          "cohesion": 12
+        },
+        "log": "政府與反對派達成妥協，科學院設施得以保全，但研究進度被迫放緩。"
+      }
+    ]
+  },
+  {
+    "id": "evt_crisis_bioweapon_28",
+    "stage": "biological",
+    "title": "生態實驗室逆轉災變",
+    "description": "用於修復環境的合成菌株發生非預期突變，開始反向分解實驗室周邊的生質材料與設施。",
+    "weight": 13,
+    "conditions": {
+      "min_turn": 4
+    },
+    "choices": [
+      {
+        "label": "立即投放高溫滅菌彈，徹底封鎖該區域",
+        "hint": "生態與能源受創，但成功阻止災情擴散",
+        "effects": {
+          "ecology": -14,
+          "energy": -10,
+          "cohesion": -4
+        },
+        "log": "高溫淨化摧毀了突變菌株，周邊生態需要時間恢復。"
+      },
+      {
+        "label": "嘗試逆向修改菌株基因，挽救生態設施",
+        "hint": "55% 機率修復並大幅提升生態；45% 機率失控摧毀設施（失去 1 項已點科技）",
+        "gamble": {
+          "success_rate": 0.55,
+          "on_success": {
+            "effects": {
+              "ecology": 14,
+              "signal": 4,
+              "cohesion": 6
+            },
+            "log": "基因補丁精準命中突變位點，合成菌株重新恢復穩定運作！"
+          },
+          "on_failure": {
+            "effects": {
+              "ecology": -18,
+              "energy": -8,
+              "cohesion": -10
+            },
+            "lose_tech_count": 1,
+            "log": "突變菌株腐蝕了實驗室管線與核心設備，整套技術體系被迫廢棄。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_dark_forest_hunter_29",
+    "stage": "cosmic_echo",
+    "title": "「光粒」邊緣掃描：黑暗森林獵人鎖定",
+    "description": "隨著訊號強度突破中後期門檻，深空陣列偵測到來自鄰近星域的冷酷引力透鏡掃描——某個高等「獵人」文明已鎖定你的座標！",
+    "weight": 22,
+    "conditions": {
+      "min_turn": 5,
+      "min_signal": 55
+    },
+    "choices": [
+      {
+        "label": "賭上文明命運：全功率發射最終脈衝，搶在打擊前完成廣播",
+        "hint": "45% 機率直接大幅推進訊號 +30%；55% 機率遭光粒打擊（直接滅絕）",
+        "gamble": {
+          "success_rate": 0.45,
+          "on_success": {
+            "effects": {
+              "signal": 30,
+              "energy": -15,
+              "cohesion": 15
+            },
+            "log": "在獵人完成校準前，你的全頻段脈衝率先穿透星際塵埃，成功混淆了對方的定位演算法！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -20,
+              "energy": -100,
+              "ecology": -100,
+              "cohesion": -100
+            },
+            "custom_ending": {
+              "title": "黑暗森林打擊：光粒摧毀母恆星",
+              "reason": "一顆接近光速的微小質量點精準命中了你的母恆星，劇烈的超新星級耀斑在數小時內蒸發了整個行星文明。"
+            },
+            "log": "太遲了——一道微弱的藍移閃光掠過外軌道，母恆星在瞬間失去平衡並劇烈膨脹。"
+          }
+        }
+      },
+      {
+        "label": "緊急啟動軌道欺騙陣列，偽裝成死寂岩石行星",
+        "hint": "大幅犧牲訊號與能源，但成功躲過黑暗森林獵人的鎖定",
+        "effects": {
+          "signal": -14,
+          "energy": -18,
+          "ecology": -4,
+          "cohesion": -8
+        },
+        "add_flags": [
+          "dark_forest_protocol"
+        ],
+        "log": "全球電網瞬間熄燈進入靜默偽裝，獵人的掃描波束掠過星球卻未發現異常。"
+      },
+      {
+        "label": "[跨文化深空倫理教育] 引爆誘餌衛星製造恆星閃爍假象",
+        "hint": "科技專屬：誘導獵人誤判目標位置，安全推進訊號",
+        "required_techs": [
+          "tech_coh_ethics"
+        ],
+        "effects": {
+          "signal": 12,
+          "energy": -14,
+          "cohesion": 8
+        },
+        "add_flags": [
+          "decoded_alien_math"
+        ],
+        "log": "誘餌衛星在外圍製造出完美的假座標訊號，獵人的打擊光粒擦肩而過！"
+      }
+    ]
+  },
+  {
+    "id": "evt_cosmic_voyager_30",
+    "stage": "cosmic_echo",
+    "title": "截獲古老探測器：航海家一號與「黯淡藍點」",
+    "description": "深空巡邏網捕獲了一具來自數萬年前的微型金屬探測器——它的高增益天線早已沉默，卻攜帶著一張刻滿幾何圖譜的鍍金唱片，以及一張極度遙遠的回眸影像：一粒懸浮在陽光微塵中的「黯淡藍點（Pale Blue Dot）」。原來在這片寂靜黑暗的宇宙中，曾經有另一群智慧生命存在過。",
+    "weight": 28,
+    "conditions": {
+      "min_turn": 2,
+      "required_flags": [
+        "on_voyager_path"
+      ]
+    },
+    "choices": [
+      {
+        "label": "向全文明公開金唱片與「黯淡藍點」影像，點燃星海共鳴",
+        "hint": "大幅提升社會凝聚與訊號進度，獲得「黯淡藍點共鳴」被動加成",
+        "effects": {
+          "signal": 14,
+          "energy": -4,
+          "ecology": 4,
+          "cohesion": 22
+        },
+        "add_flags": [
+          "pale_blue_dot_discovered"
+        ],
+        "log": "「我們並不孤單。」看著那粒懸浮在宇宙微塵中的黯淡藍點，全文明放下紛爭，決心將回音送回那個古老座標。"
+      },
+      {
+        "label": "秘密回收同位素電池並逆向解析脈衝星座標圖",
+        "hint": "大幅提升訊號與能源，但隱瞞真相會削弱社會凝聚",
+        "effects": {
+          "signal": 18,
+          "energy": 14,
+          "ecology": 0,
+          "cohesion": -10
+        },
+        "add_flags": [
+          "decoded_alien_math"
+        ],
+        "log": "科學家從金唱片破譯出先進的深空調變演算法，但封鎖消息的舉動在民間引發了猜忌。"
+      },
+      {
+        "label": "[跨文化深空倫理教育] 為探測器補充能源並附掛本星球的問候晶片",
+        "hint": "科技專屬：同時獲得「黯淡藍點共鳴」與「外星調變演算法」雙重傳承",
+        "required_techs": [
+          "tech_coh_ethics"
+        ],
+        "effects": {
+          "signal": 16,
+          "energy": -6,
+          "ecology": 6,
+          "cohesion": 18
+        },
+        "add_flags": [
+          "pale_blue_dot_discovered",
+          "decoded_alien_math"
+        ],
+        "log": "兩顆星球的問候被並肩刻在同一道深空航線上，航海家一號帶著雙倍的記憶再度駛向宇宙深處。"
+      }
+    ]
+  },
+  {
+    "id": "evt_final_filter_climax_31",
+    "stage": "cosmic_echo",
+    "title": "大過濾器終局倒數：第一道深空信標總裝",
+    "description": "全球射電陣列與軌道發射節點已同步至 85% 以上臨界功率。距離點亮跨星系燈塔僅剩最後一步——但全頻段預熱產生的電磁餘輝已無法隱藏，全人類必須在這一刻做出最終抉擇。",
+    "weight": 999,
+    "conditions": {
+      "min_signal": 85
+    },
+    "choices": [
+      {
+        "label": "全功率點火！啟動最終氫線脈衝廣播",
+        "hint": "70% 機率直接衝破 100% 跨越靜默；30% 機率主饋源過載燒毀，大幅消耗能源與凝聚",
+        "gamble": {
+          "success_rate": 0.7,
+          "on_success": {
+            "effects": {
+              "signal": 20,
+              "energy": -8,
+              "cohesion": 12
+            },
+            "log": "全行星電網與軌道陣列在轟鳴中完美共振，第一道高功率氫線脈衝正式射向銀河中心！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -10,
+              "energy": -22,
+              "ecology": -6,
+              "cohesion": -18
+            },
+            "log": "主饋源在點火瞬間過載熔毀！文明必須在廢墟中重整旗鼓，再試一次。"
+          }
+        }
+      },
+      {
+        "label": "分階段穩健校準，確保電網與社會不崩潰",
+        "hint": "穩定推進訊號 +8%，消耗適量能源與生態",
+        "effects": {
+          "signal": 8,
+          "energy": -10,
+          "ecology": -5,
+          "cohesion": 6
+        },
+        "log": "工程團隊按部就班完成分段校準，發射功率已觸及最後門檻。"
+      },
+      {
+        "label": "[高能零點反應爐] 以零點能源鎖定超穩定諧振頻率",
+        "hint": "科技專屬：無風險完成最終共振，直接點亮深空信標",
+        "required_techs": [
+          "tech_energy_zeropoint_reactor"
+        ],
+        "effects": {
+          "signal": 20,
+          "energy": -6,
+          "cohesion": 12
+        },
+        "log": "零點能源提供了絕對穩定的相位鎖定，星際信標在完美靜謐中準時發射！"
+      },
+      {
+        "label": "[蓋亞行星氣候調控矩陣] 以電離層諧振放大訊號並守護生態",
+        "hint": "科技專屬：將大氣電離層化為天然天線，無傷衝刺 100%",
+        "required_techs": [
+          "tech_eco_gaia_matrix"
+        ],
+        "effects": {
+          "signal": 20,
+          "ecology": 6,
+          "cohesion": 10
+        },
+        "log": "蓋亞矩陣引導全球電離層共振，整顆行星大氣化身巨型天線將訊號送入深空！"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_mammal_01",
+    "stage": "biological",
+    "title": "【哺乳類專屬】部落記憶與語言巴別塔",
+    "description": "跨大陸的語言方言與文化隔閡，讓全球射電陣列的協同工程陷入溝通僵局。",
+    "weight": 22,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_mammal"
+      ]
+    },
+    "choices": [
+      {
+        "label": "推動全球統一共情廣播與雙語教育網",
+        "hint": "大幅凝聚跨洲共識並推進訊號，但消耗適量能源",
+        "effects": {
+          "signal": 6,
+          "energy": -8,
+          "ecology": 0,
+          "cohesion": 14
+        },
+        "log": "共同的星際語言讓各大洲工程團隊首次實現無縫協作。"
+      },
+      {
+        "label": "維持多語系部落自治，以分散式陣列各自建設",
+        "hint": "保護在地生態與文化多樣性，穩健推進訊號但略微分散凝聚",
+        "effects": {
+          "signal": 10,
+          "energy": -4,
+          "ecology": 6,
+          "cohesion": -6
+        },
+        "log": "各聚落以不同方言編碼深空訊息，陣列群落如繁星般各自開花。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_mammal_02",
+    "stage": "technological",
+    "title": "【哺乳類專屬】代際休眠與親情倫理危機",
+    "description": "為加速深空工程與節省維生資源，科學院提出強制「低溫冬眠輪班」計畫，引發哺乳類天性的強烈倫理抗爭。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 6,
+      "required_flags": [
+        "species_mammal"
+      ]
+    },
+    "choices": [
+      {
+        "label": "透過公民審議改為自願輪替休眠計畫",
+        "hint": "兼顧社會凝聚與工程進度，溫和推進訊號",
+        "effects": {
+          "signal": 10,
+          "energy": -6,
+          "cohesion": 10
+        },
+        "log": "自願者懷著對後代的祝福進入休眠艙，社會對深空計畫更加認同。"
+      },
+      {
+        "label": "賭一把：全面導入基因冬眠加速深空建設",
+        "hint": "60% 機率大幅節省能源並衝刺訊號；40% 機率引發倫理反撲重創凝聚",
+        "gamble": {
+          "success_rate": 0.6,
+          "on_success": {
+            "effects": {
+              "signal": 18,
+              "energy": 10,
+              "cohesion": 4
+            },
+            "log": "可控冬眠技術奇蹟般穩定運作，文明產能與節能效率雙雙暴增！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -6,
+              "cohesion": -20,
+              "ecology": -8
+            },
+            "log": "多起休眠艙事故引爆全球抗議潮，科學機構公信力受創。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_species_cephalopod_01",
+    "stage": "technological",
+    "title": "【頭足類專屬】突破海面電磁波衰減屏障",
+    "description": "深海環境雖保護了你們免受輻射傷害，但海水會吸收絕大多數無線電波，必須克服從海洋向宇宙發射訊號的物理難關。",
+    "weight": 24,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_cephalopod"
+      ]
+    },
+    "choices": [
+      {
+        "label": "培育巨型浮動珊瑚礁平台作為海面天線基地",
+        "hint": "穩健突破大氣發射門檻並兼顧海洋生態",
+        "effects": {
+          "signal": 12,
+          "energy": -10,
+          "ecology": 6,
+          "cohesion": 4
+        },
+        "log": "隨洋流漂浮的生物礁天線群成功穿透雲層，發出第一道穩定測試波。"
+      },
+      {
+        "label": "賭一把：集結深海生物電場共振穿透電離層",
+        "hint": "55% 機率實現低能耗超強發射；45% 機率生物電場過載傷及海洋生態",
+        "gamble": {
+          "success_rate": 0.55,
+          "on_success": {
+            "effects": {
+              "signal": 20,
+              "energy": 8,
+              "cohesion": 6
+            },
+            "log": "千萬隻頭足類的生物電流完美同步，海面竟直接射出高功率極光脈衝！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -6,
+              "ecology": -14,
+              "cohesion": -10
+            },
+            "log": "共振頻率失準引發局部海域電離毒化，海洋生態遭受重創。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_species_cephalopod_02",
+    "stage": "cosmic_echo",
+    "title": "【頭足類專屬】九腦分散神經的宇宙共鳴",
+    "description": "頭足類獨特的分散式觸手神經網，意外在深海寂靜中感應到來自銀河深處的微弱引力波漣漪。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 6,
+      "required_flags": [
+        "species_cephalopod"
+      ]
+    },
+    "choices": [
+      {
+        "label": "將全球海洋聲納網改裝為行星級引力波干涉儀",
+        "hint": "大幅推進訊號並破譯外星調變演算法，但消耗較多能源",
+        "effects": {
+          "signal": 16,
+          "energy": -10,
+          "cohesion": 8
+        },
+        "add_flags": [
+          "decoded_alien_math"
+        ],
+        "log": "全海洋的聲納陣列捕捉到宇宙背景中的規律脈動，成功解析出跨星系編碼！"
+      },
+      {
+        "label": "封存未知感應紀錄，專注守護深海家園",
+        "hint": "大幅穩定生態與族群凝聚力",
+        "effects": {
+          "signal": 4,
+          "ecology": 12,
+          "cohesion": 8
+        },
+        "log": "長老議會決定暫不回應深空漣漪，深海家園迎來一段安寧的繁榮期。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_silicon_01",
+    "stage": "technological",
+    "title": "【矽基體專屬】晶格過熱與記憶碎片化",
+    "description": "長期高頻運算使矽基個體的晶格記憶產生熱噪聲與分化，部分族群開始遺忘早期生態保護協議。",
+    "weight": 24,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_silicon"
+      ]
+    },
+    "choices": [
+      {
+        "label": "執行定期地熱退火與集體記憶校準儀式",
+        "hint": "大幅修復社會凝聚與生態意識，消耗少量能源",
+        "effects": {
+          "signal": 4,
+          "energy": -8,
+          "ecology": 6,
+          "cohesion": 14
+        },
+        "log": "結晶網路在低溫退火中重新對齊記憶相位，矽基群體重拾共同目標。"
+      },
+      {
+        "label": "捨棄情感冗餘，全力超頻電晶體陣列衝刺訊號",
+        "hint": "大幅提升訊號與能源，但嚴重削弱凝聚力與生態穩定",
+        "effects": {
+          "signal": 18,
+          "energy": 10,
+          "ecology": -8,
+          "cohesion": -14
+        },
+        "log": "極致理性主導了運算矩陣，深空發射功率暴增，但群體內部分裂加劇。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_silicon_02",
+    "stage": "cosmic_echo",
+    "title": "【矽基體專屬】行星地函壓電共鳴天線",
+    "description": "矽基工程師發現可以直接激發整顆行星地函的矽酸鹽晶體，將整顆星球變成一座巨型壓電深空發射器！",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 6,
+      "required_flags": [
+        "species_silicon"
+      ]
+    },
+    "choices": [
+      {
+        "label": "賭一把：引爆地函壓電共振發射超強脈衝",
+        "hint": "65% 機率直接推進訊號 +26% 與能源 +12%；35% 機率引發全球板塊劇震",
+        "gamble": {
+          "success_rate": 0.65,
+          "on_success": {
+            "effects": {
+              "signal": 26,
+              "energy": 12,
+              "cohesion": 6
+            },
+            "log": "整顆行星的地殼隨著精準頻率微幅震動，一道貫穿數千光年的電磁光束沖天而起！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -8,
+              "ecology": -22,
+              "cohesion": -16
+            },
+            "log": "壓電脈衝失控引發超級板塊地震，地表生態與晶格聚落遭受重創！"
+          }
+        }
+      },
+      {
+        "label": "僅以表層晶體陣列進行溫和調變發射",
+        "hint": "穩健推進訊號並小幅保護生態",
+        "effects": {
+          "signal": 12,
+          "energy": -6,
+          "ecology": 4,
+          "cohesion": 4
+        },
+        "log": "表層壓電陣列穩定運轉，避開了地殼撕裂的風險。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_cephalopod_03",
+    "stage": "biological",
+    "title": "【頭足類專屬】洋流溫鹽環流停滯與深海缺氧",
+    "description": "行星海洋熱鹽循環出現異常減速，深海氧含量驟降，威脅底棲頭足類聚落的生存。",
+    "weight": 22,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 3,
+      "required_flags": [
+        "species_cephalopod"
+      ]
+    },
+    "choices": [
+      {
+        "label": "引導海底地熱噴口能量，人為重啟深層洋流對流",
+        "hint": "消耗能源換取海洋生態大幅回穩",
+        "effects": {
+          "energy": -12,
+          "ecology": 14,
+          "cohesion": 4
+        },
+        "log": "人工熱羽流成功帶動底層海水循環，深海氧含量恢復正常。"
+      },
+      {
+        "label": "組織大規模淺海珊瑚層遷徙，暫緩深空工程",
+        "hint": "保住生態與族群凝聚，但訊號進度略微倒退",
+        "effects": {
+          "signal": -8,
+          "ecology": 10,
+          "cohesion": 8
+        },
+        "log": "各深海城邦有序遷往高氧淺海區，全族展現出驚人的危機協作力。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_cephalopod_04",
+    "stage": "technological",
+    "title": "【頭足類專屬】擬態色素網路：無聲的光學議會",
+    "description": "頭足類利用體表千萬顆變色色素細胞進行高速視覺對話，工程師提議將這套生物光學協議升級為全球通訊網。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 5,
+      "required_flags": [
+        "species_cephalopod"
+      ]
+    },
+    "choices": [
+      {
+        "label": "建置全球海底光纖與生物發光共識矩陣",
+        "hint": "大幅提升凝聚力並穩步推進訊號",
+        "effects": {
+          "signal": 8,
+          "energy": -6,
+          "cohesion": 16
+        },
+        "log": "深海城市化為閃爍的光之海洋，所有決議在無聲的光影流轉中瞬間達成共識。"
+      },
+      {
+        "label": "將生物光學編碼轉化為大氣雷射深空信標",
+        "hint": "大幅推進訊號進度，但消耗能源且內部意見分歧",
+        "effects": {
+          "signal": 16,
+          "energy": -10,
+          "cohesion": -6
+        },
+        "log": "高功率藍綠雷射穿透海面直射星際，但部分保守群落擔憂過於高調。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_silicon_03",
+    "stage": "technological",
+    "title": "【矽基體專屬】磁暴記憶翻轉與邏輯校驗",
+    "description": "高能宇宙射線穿透大氣，造成部分矽基個體的半導體記憶單元發生位元翻轉。",
+    "weight": 22,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_silicon"
+      ]
+    },
+    "choices": [
+      {
+        "label": "將核心運算群落遷入深層玄武岩屏蔽洞穴",
+        "hint": "消耗能源進行物理屏蔽，大幅穩定群體凝聚與環境安全",
+        "effects": {
+          "energy": -10,
+          "ecology": 4,
+          "cohesion": 14
+        },
+        "log": "厚重岩層阻隔了宇宙射線，矽基文明的邏輯結構重歸純淨。"
+      },
+      {
+        "label": "賭一把：放任位元突變並篩選其中的演算法奇才",
+        "hint": "55% 機率爆發算力躍進；45% 機率核心邏輯毀損（失去 1 項已點科技）",
+        "gamble": {
+          "success_rate": 0.55,
+          "on_success": {
+            "effects": {
+              "signal": 20,
+              "energy": 10
+            },
+            "log": "隨機位元翻轉竟演化出前所未見的壓縮編碼，訊號效率暴增！"
+          },
+          "on_failure": {
+            "effects": {
+              "energy": -8,
+              "cohesion": -18
+            },
+            "lose_tech_count": 1,
+            "log": "惡性邏輯病毒迅速擴散，一組關鍵研究架構被迫徹底格式化。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_species_silicon_04",
+    "stage": "biological",
+    "title": "【矽基體專屬】稀土晶礦枯竭與節點休眠協議",
+    "description": "表層高純度矽酸鹽與稀土礦脈接近開採極限，必須決定如何分配維持矽基生命與深空天線的材料。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 3,
+      "required_flags": [
+        "species_silicon"
+      ]
+    },
+    "choices": [
+      {
+        "label": "將半數低階節點轉入晶格休眠，資源全力集中天線陣列",
+        "hint": "大幅提升訊號與能源，但嚴重打擊群體凝聚",
+        "effects": {
+          "signal": 14,
+          "energy": 12,
+          "cohesion": -12
+        },
+        "log": "數百萬矽基節點靜默封存為休眠晶體，騰出的能量與礦物全部注入深空計畫。"
+      },
+      {
+        "label": "深鑽地殼開採替代礦脈，維持全體節點運作",
+        "hint": "大幅提升群體凝聚，但消耗能源並造成地質生態壓力",
+        "effects": {
+          "energy": -10,
+          "ecology": -10,
+          "cohesion": 12
+        },
+        "log": "全體節點共同分擔開採負荷，沒有任何個體被強制關機。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_silicon_05",
+    "stage": "cosmic_echo",
+    "title": "【矽基體專屬】純粹邏輯廣播還是保留共生記憶？",
+    "description": "隨著深空發射進入中後期，核心陣列提議刪除所有「早期生物演化情感碼」以騰出最大頻寬。",
+    "weight": 18,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 6,
+      "required_flags": [
+        "species_silicon"
+      ]
+    },
+    "choices": [
+      {
+        "label": "堅持保留共生情感碼，向宇宙證明我們曾有過溫度",
+        "hint": "大幅提升社會凝聚與溫和推進訊號",
+        "effects": {
+          "signal": 6,
+          "cohesion": 16
+        },
+        "log": "冰冷的結晶網路保留了誕生時的溫暖記憶，這份獨特的訊號更具備靈魂。"
+      },
+      {
+        "label": "刪除情感冗餘模組，執行極致壓縮的純粹邏輯廣播",
+        "hint": "大幅推進訊號 +20% 並實現邏輯隔離，但削弱社會凝聚",
+        "effects": {
+          "signal": 20,
+          "cohesion": -12
+        },
+        "add_flags": [
+          "ai_contained"
+        ],
+        "log": "情感冗餘被徹底清除，射電陣列以絕對零誤差的冷酷效率向宇宙發送脈衝。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_avian_01",
+    "stage": "technological",
+    "title": "高空平流層風洞天線陣",
+    "description": "空域群飛鳥類文明不願將射電天線囚禁於地表峽谷，工程師提議利用噴射氣流與高空浮空平台，在平流層之上搭建可隨氣流滑翔調整指向的巨型天線網。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 2,
+      "required_flags": [
+        "species_avian"
+      ]
+    },
+    "choices": [
+      {
+        "label": "A. 啟動平流層浮空天線網，順應高空西風帶編隊校準",
+        "hint": "大幅提升訊號與凝聚度，略微消耗能源",
+        "effects": {
+          "signal": 14,
+          "energy": -6,
+          "ecology": 2,
+          "cohesion": 8
+        },
+        "log": "數千座輕量化反射帆乘著平流層氣流展開，訊號穿透低層雲霧直抵深空。"
+      },
+      {
+        "label": "B. 改建高山懸崖巢都為固定式射電基站",
+        "hint": "節省能源並穩定生態，訊號推進較為溫和",
+        "effects": {
+          "signal": 7,
+          "energy": 4,
+          "ecology": 5,
+          "cohesion": 4
+        },
+        "log": "群鳥沿著險峻山脊築起石質天線塔，兼顧傳統棲地與遠距通訊。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_avian_02",
+    "stage": "biological",
+    "title": "地磁偏轉與大遷徙迷航危機",
+    "description": "高功率深空發射測試干擾了行星弱磁場，依賴地磁感應進行跨半球遷徙的數百萬候鳥在暴風圈上空盤旋迷失，引發空域族群恐慌。",
+    "weight": 18,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_avian"
+      ]
+    },
+    "choices": [
+      {
+        "label": "A. 暫停大功率測試並為遷徙群落部署光學領航信標",
+        "hint": "保護生態與族群凝聚，訊號進度暫時回退",
+        "effects": {
+          "signal": -5,
+          "energy": -4,
+          "ecology": 10,
+          "cohesion": 12
+        },
+        "log": "無數領航火光點亮雲海，候鳥安全抵達越冬棲地，全空域對領袖報以共鳴鳴唱。"
+      },
+      {
+        "label": "B. 維持廣播測試，將地磁脈衝改寫為人工導航頻段",
+        "hint": "65% 機率成功融合導航並推進訊號，35% 機率引發大規模迷航災難",
+        "gamble": {
+          "success_rate": 0.65,
+          "on_success": {
+            "effects": {
+              "signal": 13,
+              "energy": 2,
+              "ecology": 3,
+              "cohesion": 6
+            },
+            "log": "鳥群迅速學會解讀人工導航脈衝，遷徙路線與深空陣列達成完美同步！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -4,
+              "energy": -6,
+              "ecology": -15,
+              "cohesion": -14
+            },
+            "log": "人工脈衝出現相位錯亂，大量遷徙群落墜入風暴洋，全文明陷入哀悼與分裂。"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_species_reptile_01",
+    "stage": "technological",
+    "title": "百年冬眠協議與低耗能深空計算",
+    "description": "變溫爬行類文明發現自己擁有其他物種難以企及的優勢：在等待深空回波或資源匱乏的漫長冬季，整個社會可以主動降低體溫進入集體休眠，只留下極低耗能的自動化陣列運轉。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 2,
+      "required_flags": [
+        "species_reptile"
+      ]
+    },
+    "choices": [
+      {
+        "label": "A. 實施季節性集體休眠與極簡自動廣播調度",
+        "hint": "大幅補充能源與生態韌性，穩步累積訊號",
+        "effects": {
+          "signal": 8,
+          "energy": 14,
+          "ecology": 8,
+          "cohesion": -2
+        },
+        "log": "城邦在寒季歸於靜默，省下的龐大電力全數注入深空放大器。"
+      },
+      {
+        "label": "B. 興建地熱恆溫議會廳，維持全年度不間斷科研",
+        "hint": "快速推進訊號與社會凝聚，但消耗地熱能源",
+        "effects": {
+          "signal": 13,
+          "energy": -8,
+          "ecology": -3,
+          "cohesion": 10
+        },
+        "log": "地下熔岩導管點亮了四季如夏的科研穹頂，爬行類學者日夜校準射電頻譜。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_reptile_02",
+    "stage": "sociological",
+    "title": "地熱孵化場與恆溫世代之爭",
+    "description": "基因學者提出「人工恆溫孵化計畫」，宣稱能讓下一代獲得更快的大腦反應速度以突破高階物理瓶頸；傳統長老派卻警告這將摧毀祖先傳承億年的低耗能生存本能。",
+    "weight": 18,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_reptile"
+      ]
+    },
+    "choices": [
+      {
+        "label": "A. 核准部分恆溫孵化實驗，加速高階科技推演",
+        "hint": "提升訊號與能源開發效率，但引發社會價值觀震盪",
+        "effects": {
+          "signal": 12,
+          "energy": 5,
+          "ecology": -4,
+          "cohesion": -10
+        },
+        "log": "新世代以驚人的思維速度重寫了訊號編碼演算法，卻也拉大了與傳統氏族的隔閡。"
+      },
+      {
+        "label": "B. 堅守自然變溫孵化律法，維護跨世紀耐心傳統",
+        "hint": "大幅穩固生態與社會凝聚，訊號穩健前進",
+        "effects": {
+          "signal": 6,
+          "energy": 4,
+          "ecology": 9,
+          "cohesion": 12
+        },
+        "log": "長老議會維持了穩健的節奏：在宇宙尺度下，耐心比急躁更能活過大過濾器。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_insect_01",
+    "stage": "technological",
+    "title": "費洛蒙共振矩陣與千萬節點算力",
+    "description": "單一昆蟲的大腦容量有限，但當千萬個工蜂與智囊節點透過精密費洛蒙與微弱生物電串聯時，整座地下巢都化作了一台龐大的平行運算超級電腦。",
+    "weight": 20,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 2,
+      "required_flags": [
+        "species_insect"
+      ]
+    },
+    "choices": [
+      {
+        "label": "A. 擴建跨大陸化學中繼巢塔，啟動全巢群平行算力",
+        "hint": "強力推進訊號與能源效率，微幅耗損生態",
+        "effects": {
+          "signal": 15,
+          "energy": 6,
+          "ecology": -6,
+          "cohesion": 8
+        },
+        "log": "千萬個節點同時共振出複雜的傅立葉級數，深空廣播的訊雜比瞬間躍升。"
+      },
+      {
+        "label": "B. 將地下菌圃與算力巢室結合，建立零廢棄循環生態",
+        "hint": "兼顧生態恢復與穩定訊號推進",
+        "effects": {
+          "signal": 8,
+          "energy": 4,
+          "ecology": 12,
+          "cohesion": 6
+        },
+        "log": "真菌與幾丁質迴廊形成完美的地下共生體，穩健支撐起星際通訊工程。"
+      }
+    ]
+  },
+  {
+    "id": "evt_species_insect_02",
+    "stage": "sociological",
+    "title": "蜂巢個體覺醒危機",
+    "description": "長期接觸深空接收器與資訊理論後，部分負責解碼的工蟲節點突然開始展現「獨立自我意識」，拒絕服從母巢費洛蒙調度，甚至要求擁有個人名稱。",
+    "weight": 18,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 4,
+      "required_flags": [
+        "species_insect"
+      ]
+    },
+    "choices": [
+      {
+        "label": "A. 承認個體意識並建立「聯邦式多元巢群議會」",
+        "hint": "70% 機率激發前所未有的創造力突破訊號瓶頸，30% 機率導致集體協作崩潰",
+        "gamble": {
+          "success_rate": 0.7,
+          "on_success": {
+            "effects": {
+              "signal": 16,
+              "energy": 4,
+              "ecology": 4,
+              "cohesion": 10
+            },
+            "log": "個體的靈光與集體的執行力奇蹟般融合，昆蟲聯邦誕生了最璀璨的科學時代！"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -5,
+              "energy": -8,
+              "ecology": -4,
+              "cohesion": -18
+            },
+            "log": "失去統一費洛蒙協調的巢都陷入內耗與罷工，深空陣列一度停擺。"
+          }
+        }
+      },
+      {
+        "label": "B. 啟動資訊隔離與調和費洛蒙安撫躁動節點",
+        "hint": "確保母巢秩序與能源產出，但壓抑了部分創新進度",
+        "effects": {
+          "signal": 5,
+          "energy": 8,
+          "ecology": 2,
+          "cohesion": 9
+        },
+        "log": "母巢重新校準了化學諧波，秩序得以維繫，工程團隊繼續沉默地推進陣列。"
+      }
+    ]
+  },
+  {
+    "id": "evt_eco_tipping_point_32",
+    "stage": "biological",
+    "title": "海洋酸化與熱鹽環流臨界點",
+    "description": "工業廢熱與高能陣列冷卻水排放突破海洋吸收上限，全球洋流傳送帶出現停擺前兆，沿海生態與氣溫調節正迅速失控。",
+    "weight": 18,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 3
+    },
+    "choices": [
+      {
+        "label": "A. 緊急啟動大洋鹼化與人造湧升流工程",
+        "hint": "消耗大量能源與訊號進度，強行挽救生態系統",
+        "effects": {
+          "signal": -6,
+          "energy": -10,
+          "ecology": 14,
+          "cohesion": -2
+        },
+        "log": "龐大的海上中和艦隊日夜運作，洋流傳送帶在最後關頭恢復脈動。"
+      },
+      {
+        "label": "B. 優先維持射電陣列冷卻與工業產能",
+        "hint": "保住能源與訊號，但生態氣候承受劇烈衝擊",
+        "effects": {
+          "signal": 7,
+          "energy": 4,
+          "ecology": -18,
+          "cohesion": -6
+        },
+        "log": "赤道與極地溫差急劇擴大，超級風暴與赤潮吞噬了大片沿海棲地。"
+      }
+    ]
+  },
+  {
+    "id": "evt_eco_bio_monoculture_33",
+    "stage": "biological",
+    "title": "基因單一化與超級枯萎病",
+    "description": "為追求高效率養活龐大科研人口，全球糧倉與生質能源作物高度單一化。一種突變真菌正以每週數百公里的速度席捲各大陸。",
+    "weight": 16,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 5
+    },
+    "choices": [
+      {
+        "label": "A. 焚毀受感染產區並釋放野生基因多樣性庫",
+        "hint": "短期內重創糧食能源與民心，但能根除生態崩潰風險",
+        "effects": {
+          "signal": -4,
+          "energy": -8,
+          "ecology": 12,
+          "cohesion": -8
+        },
+        "log": "烈火劃過昔日良田，野生抗病物種重新紮根，生態鏈免於徹底斷裂。"
+      },
+      {
+        "label": "B. 全面噴灑廣譜基因抑制劑強行保產",
+        "hint": "50% 機率壓制疫情並保住能源，50% 機率引發土壤微生物全面滅絕",
+        "gamble": {
+          "success_rate": 0.5,
+          "on_success": {
+            "effects": {
+              "signal": 4,
+              "energy": 6,
+              "ecology": -4,
+              "cohesion": 2
+            },
+            "log": "抑制劑暫時阻斷了孢子擴散，全球產區勉強撐過這一季。"
+          },
+          "on_failure": {
+            "effects": {
+              "signal": -5,
+              "energy": -6,
+              "ecology": -22,
+              "cohesion": -10
+            },
+            "log": "抑制劑摧毀了固氮菌與授粉生態系，大陸表土迅速沙化！"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_info_schism_34",
+    "stage": "sociological",
+    "title": "星際廣播倫理分裂：暴露派 vs 靜默派",
+    "description": "隨著訊號強度節節攀升，反對主動暴露行星座標的「靜默派」與主張向宇宙呼喚的「燈塔派」在各大都市爆發激烈衝突，部分科研設施遭到佔領。",
+    "weight": 18,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 3
+    },
+    "choices": [
+      {
+        "label": "A. 召開全球公民大辯論並公開星圖風險評估",
+        "hint": "暫緩訊號與耗費行政資源，換取社會共識回穩",
+        "effects": {
+          "signal": -6,
+          "energy": -5,
+          "ecology": 2,
+          "cohesion": 15
+        },
+        "log": "透明的風險聽證會平息了多數示威，文明重新確認了跨越靜默的決心。"
+      },
+      {
+        "label": "B. 宣布廣播計畫為最高軍事機密，強制驅離抗議群眾",
+        "hint": "訊號強行推進，但社會信任與凝聚度大幅撕裂",
+        "effects": {
+          "signal": 9,
+          "energy": -3,
+          "ecology": 0,
+          "cohesion": -18
+        },
+        "log": "射電陣列在戒嚴令下繼續運轉，但地下反抗組織已在各地暗中串聯。"
+      }
+    ]
+  },
+  {
+    "id": "evt_soc_resource_riot_35",
+    "stage": "sociological",
+    "title": "高能配給暴動與反科技浪潮",
+    "description": "長期將電力與生態配額傾斜給深空工程，導致民用基礎設施老化停電。多個工業區爆發大規模罷工與機房縱火事件。",
+    "weight": 16,
+    "conditions": {
+      "phase": "civilization",
+      "min_turn": 5
+    },
+    "choices": [
+      {
+        "label": "A. 緊急將陣列備用電力調撥回民用電網",
+        "hint": "消耗能源與訊號進度，大幅安撫社會動盪",
+        "effects": {
+          "signal": -5,
+          "energy": -9,
+          "ecology": 3,
+          "cohesion": 14
+        },
+        "log": "都市燈火重新亮起，街頭對峙逐漸散去，但深空工程被迫降載。"
+      },
+      {
+        "label": "B. 動用自動化維安系統鎮壓並維持全功率供電",
+        "hint": "保住能源與訊號，但極可能引爆全面內戰危機",
+        "effects": {
+          "signal": 6,
+          "energy": 5,
+          "ecology": -6,
+          "cohesion": -20
+        },
+        "log": "無人機封鎖了發電廠外圍，城市表面恢復平靜，仇恨卻在地下沸騰。"
+      }
+    ]
+  }
+]

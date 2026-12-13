@@ -612,7 +612,7 @@ export const GalacticStarMapModal: React.FC<{
 
   return (
     <div style={styles.backdrop} onClick={onClose}>
-      <div style={styles.modalCard} onClick={(e) => e.stopPropagation()}>
+      <div className="fermi-modal-card" style={styles.modalCard} onClick={(e) => e.stopPropagation()}>
         <div style={styles.modalHeader}>
           <div>
             <div style={styles.modalSub}>GALACTIC CARTOGRAPHY // 正規化極座標銀河圖</div>

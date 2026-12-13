@@ -1,111 +1,142 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
+  font-size: 16px;
+  line-height: 1.5;
+  color-scheme: dark;
+  color: #e2e8f0;
+  background-color: #020617;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
+html,
 body {
   margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #020617;
+  font-family: var(--sans);
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+#root {
+  width: 100%;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
 p {
   margin: 0;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+.fermi-modal-card {
+  max-height: 90dvh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+@media (max-width: 768px) {
+  .fermi-container {
+    padding: 12px 10px 24px !important;
+  }
+
+  .fermi-header {
+    padding-bottom: 12px !important;
+    margin-bottom: 14px !important;
+    gap: 10px !important;
+  }
+
+  .fermi-header-title {
+    font-size: 18px !important;
+  }
+
+  .fermi-header-actions {
+    width: 100%;
+    justify-content: flex-start !important;
+    gap: 6px !important;
+  }
+
+  .fermi-header-actions > button {
+    padding: 6px 9px !important;
+    font-size: 11px !important;
+  }
+
+  .fermi-card {
+    padding: 14px !important;
+    min-height: auto !important;
+  }
+
+  .fermi-event-title {
+    font-size: 18px !important;
+  }
+
+  .fermi-modal-card {
+    padding: 16px !important;
+    border-radius: 12px !important;
+  }
+
+  .fermi-toast-stack {
+    top: 10px !important;
+    right: 10px !important;
+    left: 10px !important;
+  }
+
+  .fermi-toast-card {
+    max-width: none !important;
+    width: 100% !important;
+  }
+
+  .fermi-planet-viewport {
+    min-height: 220px !important;
+    aspect-ratio: 880 / 620;
+    height: auto !important;
+  }
+
+  .fermi-planet-topleft {
+    top: 8px !important;
+    left: 10px !important;
+    max-width: 92% !important;
+  }
+
+  .fermi-planet-topleft-title {
+    font-size: 9.5px !important;
+    line-height: 1.25 !important;
+  }
+
+  .fermi-planet-topleft-sub {
+    font-size: 11px !important;
+    padding: 3px 7px !important;
+  }
+
+  .fermi-planet-tags {
+    left: 10px !important;
+    right: 10px !important;
+    bottom: 30px !important;
+    gap: 4px !important;
+  }
+
+  .fermi-planet-tags > span {
+    font-size: 10px !important;
+    padding: 2px 6px !important;
+  }
+
+  .fermi-planet-legend {
+    bottom: 6px !important;
+    right: 8px !important;
+    font-size: 10px !important;
+    padding: 2px 7px !important;
+    gap: 8px !important;
+  }
 }

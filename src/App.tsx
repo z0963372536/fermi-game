@@ -426,11 +426,11 @@ export default function App() {
   };
 
   return (
-    <div style={styles.container}>
+    <div className="fermi-container" style={styles.container}>
       <div style={styles.wrapper}>
         {/* 頂部艦橋指揮列 */}
-        <header style={styles.header}>
-          <div style={{ flex: 1 }}>
+        <header className="fermi-header" style={styles.header}>
+          <div style={{ flex: 1, minWidth: 0 }}>
             <div style={styles.badge}>
               {gameState.phase === 'genesis'
                 ? `GENESIS_${gameState.genesisStep}/${GENESIS_TOTAL_STEPS} // 生命演化與早期過濾器`
@@ -438,7 +438,7 @@ export default function App() {
                   ? 'SPECIES_DIVERGENCE // 智慧物種演化抉擇'
                   : `ORBITAL COMMAND // ${eraInfo.code} · ${eraInfo.label}`}
             </div>
-            <h1 style={styles.title}>
+            <h1 className="fermi-header-title" style={styles.title}>
               {gameState.planet.name}
               {gameState.rebirthCount > 0 && (
                 <span style={styles.rebirthTag}>
@@ -452,7 +452,7 @@ export default function App() {
             <p style={styles.subtitle}>{gameState.planet.traitDescription}</p>
           </div>
 
-          <div style={styles.headerRight}>
+          <div className="fermi-header-actions" style={styles.headerRight}>
             <MiniGalaxyRadar
               gameState={gameState}
               beacons={beacons}
@@ -557,7 +557,9 @@ export default function App() {
             <div style={styles.deltaRow}>
               {(() => {
                 const isGenesisOutcome =
-                  gameState.pendingOutcome.eventId?.startsWith('evt_genesis_') ?? false;
+                  (gameState.pendingOutcome.eventId?.startsWith('evt_genesis_') ||
+                    gameState.pendingOutcome.eventId?.startsWith('evt_tax_')) ??
+                  false;
                 return (
                   <>
                     <DeltaPill
@@ -1119,7 +1121,7 @@ export default function App() {
       {/* 第一次進入遊戲：世界觀導言彈窗（選擇星球前顯示） */}
       {showIntroModal && (
         <div style={styles.modalBackdrop}>
-          <div style={{ ...styles.manualCard, maxWidth: '640px', textAlign: 'center', padding: '34px 32px' }}>
+          <div className="fermi-modal-card" style={{ ...styles.manualCard, maxWidth: '640px', textAlign: 'center', padding: '34px 32px' }}>
             <div style={{ ...styles.badge, marginBottom: '12px' }}>
               DEEP SPACE OBSERVATORY // 費米悖論觀測計畫
             </div>
@@ -1175,7 +1177,7 @@ export default function App() {
       {/* 開局 / 重開：三選一候選行星掃描視窗 */}
       {!showIntroModal && candidatePlanets && (
         <div style={styles.modalBackdrop}>
-          <div style={styles.modalCard}>
+          <div className="fermi-modal-card" style={styles.modalCard}>
             <div style={styles.modalHeader}>
               <div>
                 <div style={styles.badge}>DEEP SPACE SCANNER // 候選行星鎖定</div>
@@ -1259,7 +1261,7 @@ export default function App() {
       {/* ? 什麼是費米悖論 說明彈窗 */}
       {showFermiInfo && (
         <div style={{ ...styles.modalBackdrop, zIndex: 70 }} onClick={() => setShowFermiInfo(false)}>
-          <div style={{ ...styles.manualCard, maxWidth: '620px' }} onClick={(e) => e.stopPropagation()}>
+          <div className="fermi-modal-card" style={{ ...styles.manualCard, maxWidth: '620px' }} onClick={(e) => e.stopPropagation()}>
             <div style={styles.modalHeader}>
               <div>
                 <div style={styles.badge}>COSMIC ARCHIVE // 費米悖論檔案</div>
@@ -1299,7 +1301,7 @@ export default function App() {
       {/* ? 觀測站操作手冊 Modal */}
       {showManual && (
         <div style={styles.modalBackdrop} onClick={() => setShowManual(false)}>
-          <div style={styles.manualCard} onClick={(e) => e.stopPropagation()}>
+          <div className="fermi-modal-card" style={styles.manualCard} onClick={(e) => e.stopPropagation()}>
             <div style={styles.modalHeader}>
               <div>
                 <div style={styles.badge}>OPERATOR MANUAL // 觀測站操作手冊</div>
@@ -1342,10 +1344,11 @@ export default function App() {
 
       {/* 成就解鎖即時浮動通知 Toast */}
       {achievementToasts.length > 0 && (
-        <div style={styles.toastStack}>
+        <div className="fermi-toast-stack" style={styles.toastStack}>
           {achievementToasts.map(({ def, fading }) => (
             <div
               key={def.id}
+              className="fermi-toast-card"
               style={{
                 ...styles.toastCard,
                 opacity: fading ? 0 : 1,
@@ -1407,7 +1410,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   commandDeckGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(460px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))',
     gap: '16px',
     alignItems: 'stretch',
   },
@@ -1519,7 +1522,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   statsGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 155px), 1fr))',
     gap: '12px',
   },
   statCard: {
@@ -1614,7 +1617,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   bottomGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
     gap: '16px',
   },
   logBox: {
@@ -1784,7 +1787,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   reportGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))',
     gap: '12px',
   },
   reportCell: {
@@ -1831,7 +1834,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   achievementGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))',
     gap: '8px',
   },
   achievementItem: {
@@ -1887,7 +1890,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   candidateGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))',
     gap: '12px',
   },
   candidateCard: {
@@ -2039,7 +2042,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   manualGrid: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))',
     gap: '12px',
   },
   manualItem: {

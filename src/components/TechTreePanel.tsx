@@ -474,7 +474,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   treeBoard: {
     display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(245px, 1fr))',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 245px), 1fr))',
     gap: '12px',
     marginTop: '12px',
   },

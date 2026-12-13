@@ -672,7 +672,7 @@ export const PlanetViewport: React.FC<PlanetViewportProps> = ({ gameState }) => 
   const visibleTags = getVisibleTags(gameState.flags);
 
   return (
-    <div style={viewportStyles.container}>
+    <div className="fermi-planet-viewport" style={viewportStyles.container}>
       <canvas
         ref={canvasRef}
         width={880}
@@ -680,16 +680,16 @@ export const PlanetViewport: React.FC<PlanetViewportProps> = ({ gameState }) => 
         style={viewportStyles.canvas}
       />
 
-      <div style={viewportStyles.topLeftOverlay}>
-        <div style={viewportStyles.telemetryTitle}>
+      <div className="fermi-planet-topleft" style={viewportStyles.topLeftOverlay}>
+        <div className="fermi-planet-topleft-title" style={viewportStyles.telemetryTitle}>
           ORBITAL TELEMETRY // {gameState.planet.galaxySector} · {celestialFeatures}
         </div>
-        <div style={viewportStyles.telemetrySub}>{getVisualStatusSummary()}</div>
+        <div className="fermi-planet-topleft-sub" style={viewportStyles.telemetrySub}>{getVisualStatusSummary()}</div>
       </div>
 
       {/* 行星與文明特徵 HUD 疊加層（直接顯示於星球動畫左下角） */}
       {visibleTags.length > 0 && (
-        <div style={viewportStyles.bottomLeftTags}>
+        <div className="fermi-planet-tags" style={viewportStyles.bottomLeftTags}>
           {visibleTags.map((tag) => {
             const passiveNote = getTagPassiveNote(tag.key);
             return (
@@ -710,7 +710,7 @@ export const PlanetViewport: React.FC<PlanetViewportProps> = ({ gameState }) => 
         </div>
       )}
 
-      <div style={viewportStyles.bottomRightOverlay}>
+      <div className="fermi-planet-legend" style={viewportStyles.bottomRightOverlay}>
         <span>● 城市電網</span>
         <span>◎ 深空電磁波</span>
       </div>

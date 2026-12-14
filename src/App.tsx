@@ -453,59 +453,66 @@ export default function App() {
           </div>
 
           <div className="fermi-header-actions" style={styles.headerRight}>
-            <MiniGalaxyRadar
-              gameState={gameState}
-              beacons={beacons}
-              graveyard={graveyard}
-              onClick={() => setShowStarMap(true)}
-            />
-            {gameState.phase === 'civilization' && (
-              <div style={styles.rpHudChip}>
-                🧪 <span>{gameState.researchPoints}</span> RP
+            {/* 狀態列：迷你星圖、研究點數與紀元 */}
+            <div className="fermi-header-status" style={styles.headerStatusRow}>
+              <MiniGalaxyRadar
+                gameState={gameState}
+                beacons={beacons}
+                graveyard={graveyard}
+                onClick={() => setShowStarMap(true)}
+              />
+              {gameState.phase === 'civilization' && (
+                <div style={styles.rpHudChip}>
+                  🧪 <span>{gameState.researchPoints}</span> RP
+                </div>
+              )}
+              <div className="fermi-turn-box" style={styles.turnBox}>
+                <div style={styles.turnLabel}>EPOCH // 紀元</div>
+                <div className="fermi-turn-value" style={styles.turnValue}>
+                  {String(gameState.turn).padStart(3, '0')}
+                </div>
               </div>
-            )}
-            <button onClick={handleRestart} style={styles.muteBtn} title="重新掃描 3 顆候選行星">
-              🛰️ 切換目標
-            </button>
-            <button
-              onClick={() => {
-                soundEngine.playTick();
-                setShowFermiInfo(true);
-              }}
-              style={styles.muteBtn}
-              title="了解費米悖論與大過濾器"
-            >
-              ？什麼是費米悖論
-            </button>
-            <button
-              onClick={() => {
-                soundEngine.playTick();
-                setShowManual(true);
-              }}
-              style={styles.muteBtn}
-              title="查看觀測站操作手冊與快捷鍵"
-            >
-              ? 規則
-            </button>
-            <button
-              onClick={toggleBgm}
-              style={{
-                ...styles.muteBtn,
-                borderColor: bgmPlaying && !muted ? '#38bdf8' : '#1e293b',
-                color: bgmPlaying && !muted ? '#7dd3fc' : '#94a3b8',
-              }}
-              title="切換星際效應風格管風琴／極簡琶音背景配樂"
-            >
-              {bgmPlaying && !muted ? `🎵 BGM·${bgmThemeLabel}` : '🎵 BGM 關'}
-            </button>
-            <button onClick={toggleMute} style={styles.muteBtn}>
-              {muted ? '🔇 靜音' : '🔊 遙測音效'}
-            </button>
-            <div style={styles.turnBox}>
-              <div style={styles.turnLabel}>EPOCH // 紀元</div>
-              <div style={styles.turnValue}>
-                {String(gameState.turn).padStart(3, '0')}
-              </div>
+            </div>
+
+            {/* 功能工具列：目標、知識庫、音效 */}
+            <div className="fermi-header-toolbar" style={styles.headerToolbar}>
+              <button onClick={handleRestart} style={styles.muteBtn} title="重新掃描 3 顆候選行星">
+                🛰️ 切換目標
+              </button>
+              <button
+                onClick={() => {
+                  soundEngine.playTick();
+                  setShowFermiInfo(true);
+                }}
+                style={styles.muteBtn}
+                title="了解費米悖論與大過濾器"
+              >
+                🌌 費米悖論
+              </button>
+              <button
+                onClick={() => {
+                  soundEngine.playTick();
+                  setShowManual(true);
+                }}
+                style={styles.muteBtn}
+                title="查看觀測站操作手冊與快捷鍵"
+              >
+                📖 規則
+              </button>
+              <button
+                onClick={toggleBgm}
+                style={{
+                  ...styles.muteBtn,
+                  borderColor: bgmPlaying && !muted ? '#38bdf8' : '#1e293b',
+                  color: bgmPlaying && !muted ? '#7dd3fc' : '#94a3b8',
+                }}
+                title="切換星際效應風格管風琴／極簡琶音背景配樂"
+              >
+                {bgmPlaying && !muted ? `🎵 ${bgmThemeLabel}` : '🎵 BGM 關'}
+              </button>
+              <button onClick={toggleMute} style={styles.muteBtn} title="開啟或靜音遙測音效">
+                {muted ? '🔇 靜音' : '🔊 音效'}
+              </button>
             </div>
           </div>
         </header>
@@ -1457,8 +1464,23 @@ const styles: Record<string, React.CSSProperties> = {
   },
   headerRight: {
     display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'flex-end',
+    gap: '8px',
+  },
+  headerStatusRow: {
+    display: 'flex',
     alignItems: 'center',
+    justifyContent: 'flex-end',
     gap: '10px',
+    flexWrap: 'wrap',
+  },
+  headerToolbar: {
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'flex-end',
+    gap: '6px',
+    flexWrap: 'wrap',
   },
   muteBtn: {
     backgroundColor: '#0f172a',

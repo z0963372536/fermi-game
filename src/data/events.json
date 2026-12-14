@@ -834,7 +834,11 @@
     "weight": 20,
     "conditions": {
       "min_turn": 5,
-      "min_signal": 50
+      "min_signal": 50,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_insect"
+      ]
     },
     "choices": [
       {
@@ -995,7 +999,14 @@
     "weight": 16,
     "conditions": {
       "min_turn": 5,
-      "min_signal": 50
+      "min_signal": 50,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_cephalopod",
+        "species_avian",
+        "species_reptile",
+        "species_insect"
+      ]
     },
     "illustration": "space_pilgrims",
     "choices": [
@@ -1158,7 +1169,10 @@
     "description": "深海探勘隊在萬米海溝熱泉附近發現了基於非碳骨架的微型自催化生命形式，這證明了生命在宇宙中的普遍性，全球引發探索狂熱。",
     "weight": 15,
     "conditions": {
-      "min_turn": 3
+      "min_turn": 3,
+      "forbidden_flags": [
+        "species_silicon"
+      ]
     },
     "illustration": "deep_sea_life",
     "choices": [
@@ -1361,7 +1375,11 @@
     "description": "激進反科技組織滲透核心數據中心，企圖抹除多年累積的實驗成果與基礎設施。",
     "weight": 14,
     "conditions": {
-      "min_turn": 5
+      "min_turn": 5,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_insect"
+      ]
     },
     "choices": [
       {
@@ -2407,7 +2425,11 @@
     "weight": 16,
     "conditions": {
       "phase": "civilization",
-      "min_turn": 5
+      "min_turn": 5,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_cephalopod"
+      ]
     },
     "choices": [
       {
@@ -2491,7 +2513,11 @@
     "weight": 16,
     "conditions": {
       "phase": "civilization",
-      "min_turn": 5
+      "min_turn": 5,
+      "forbidden_flags": [
+        "species_silicon",
+        "species_insect"
+      ]
     },
     "choices": [
       {

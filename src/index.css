@@ -64,13 +64,37 @@ p {
 
   .fermi-header-actions {
     width: 100%;
-    justify-content: flex-start !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+
+  .fermi-header-status {
+    width: 100%;
+    justify-content: space-between !important;
+    gap: 8px !important;
+  }
+
+  .fermi-turn-box {
+    padding: 6px 10px !important;
+  }
+
+  .fermi-turn-value {
+    font-size: 18px !important;
+  }
+
+  .fermi-header-toolbar {
+    width: 100%;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)) !important;
     gap: 6px !important;
   }
 
-  .fermi-header-actions > button {
-    padding: 6px 9px !important;
-    font-size: 11px !important;
+  .fermi-header-toolbar > button {
+    padding: 7px 8px !important;
+    font-size: 11.5px !important;
+    text-align: center;
+    white-space: nowrap;
   }
 
   .fermi-card {
